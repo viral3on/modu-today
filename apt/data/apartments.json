@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-06T00:55+09:00",
+"updated_at":"2026-12-06T12:21+09:00",
 "apartments":[
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"강릉오션시티아이파크"},
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"송정한신"},
@@ -18161,6 +18161,7 @@
 {"region_code":"11380","sido":"서울특별시","sigungu":"은평구","region":"서울특별시 은평구","dong":"증산동","apt":"자선메르시안(102)"},
 {"region_code":"11380","sido":"서울특별시","sigungu":"은평구","region":"서울특별시 은평구","dong":"증산동","apt":"자선메르시안(103)"},
 {"region_code":"11380","sido":"서울특별시","sigungu":"은평구","region":"서울특별시 은평구","dong":"증산동","apt":"자선메르시안(162-21)"},
+{"region_code":"11380","sido":"서울특별시","sigungu":"은평구","region":"서울특별시 은평구","dong":"증산동","apt":"증산중앙하이츠"},
 {"region_code":"11380","sido":"서울특별시","sigungu":"은평구","region":"서울특별시 은평구","dong":"증산동","apt":"청운"},
 {"region_code":"11380","sido":"서울특별시","sigungu":"은평구","region":"서울특별시 은평구","dong":"진관동","apt":"구파발10단지어울림(1011~1019동)BL3-1"},
 {"region_code":"11380","sido":"서울특별시","sigungu":"은평구","region":"서울특별시 은평구","dong":"진관동","apt":"구파발9단지래미안(916~928동)BL3-2"},
@@ -18935,6 +18936,7 @@
 {"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","dong":"야음동","apt":"동부3"},
 {"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","dong":"야음동","apt":"롯데캐슬골드1단지"},
 {"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","dong":"야음동","apt":"롯데캐슬골드2단지"},
+{"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","dong":"야음동","apt":"무룡"},
 {"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","dong":"야음동","apt":"번영로롯데인벤스스위트"},
 {"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","dong":"야음동","apt":"번영로센텀파크에일린의뜰"},
 {"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","dong":"야음동","apt":"번영로하늘채센트럴파크"},
