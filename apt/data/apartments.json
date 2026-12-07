@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-07T00:53+09:00",
+"updated_at":"2026-12-07T12:37+09:00",
 "apartments":[
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"강릉오션시티아이파크"},
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"송정한신"},
@@ -10512,6 +10512,7 @@
 {"region_code":"27230","sido":"대구광역시","sigungu":"북구","region":"대구광역시 북구","dong":"국우동","apt":"힐스테이트데시앙도남2단지"},
 {"region_code":"27230","sido":"대구광역시","sigungu":"북구","region":"대구광역시 북구","dong":"국우동","apt":"힐스테이트데시앙도남3단지"},
 {"region_code":"27230","sido":"대구광역시","sigungu":"북구","region":"대구광역시 북구","dong":"국우동","apt":"힐스테이트데시앙도남4단지"},
+{"region_code":"27230","sido":"대구광역시","sigungu":"북구","region":"대구광역시 북구","dong":"노원동1가","apt":"북구청역푸르지오에듀포레"},
 {"region_code":"27230","sido":"대구광역시","sigungu":"북구","region":"대구광역시 북구","dong":"노원동1가","apt":"삼영사랑마을"},
 {"region_code":"27230","sido":"대구광역시","sigungu":"북구","region":"대구광역시 북구","dong":"노원동2가","apt":"노원동화타운"},
 {"region_code":"27230","sido":"대구광역시","sigungu":"북구","region":"대구광역시 북구","dong":"노원동2가","apt":"노원드림뷰"},
