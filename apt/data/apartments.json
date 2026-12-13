@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-14T01:05+09:00",
+"updated_at":"2026-12-14T04:27+09:00",
 "apartments":[
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"강릉오션시티아이파크"},
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"송정한신"},
@@ -13923,6 +13923,7 @@
 {"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","dong":"송정동","apt":"남평엔시티"},
 {"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","dong":"송정동","apt":"동서하이빌아파트"},
 {"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","dong":"송정동","apt":"럭스빌비치"},
+{"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","dong":"송정동","apt":"서진늘해랑"},
 {"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","dong":"송정동","apt":"송정세양시에당"},
 {"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","dong":"송정동","apt":"쏠데까사"},
 {"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","dong":"송정동","apt":"에이스스카이뷰"},
