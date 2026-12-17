@@ -1,97 +1,37 @@
 {
-  "updatedAtKST": "2026.12.16 18:29",
+  "updatedAtKST": "2026.12.17 10:46",
   "trackedVideos": 500,
   "rankings": {
     "daily": [
-      {
-        "videoId": "FyS5dAywkEo",
-        "title": "LISA - SaWaDiKa (Official Music Video)",
-        "channelTitle": "LISAOfficialVEVO",
-        "publishedAt": "2026-09-04T00:00:05Z",
-        "thumbnail": "https://i.ytimg.com/vi/FyS5dAywkEo/mqdefault.jpg",
-        "viewCount": 271413065,
-        "gain": 0,
-        "publishedAtText": "2026.09.04"
-      },
-      {
-        "videoId": "l2hgLYbBNhE",
-        "title": "That one Short heighted friend 👧🏼 #shorts #sejalgabashorts #ytshorts",
-        "channelTitle": "Sejal Gaba",
-        "publishedAt": "2026-11-01T09:51:58Z",
-        "thumbnail": "https://i.ytimg.com/vi/l2hgLYbBNhE/mqdefault.jpg",
-        "viewCount": 137573571,
-        "gain": 0,
-        "publishedAtText": "2026.11.01"
-      },
-      {
-        "videoId": "oC6brLXQe4I",
-        "title": "BABYMONSTER - 'DESERVE' M/V",
-        "channelTitle": "BABYMONSTER",
-        "publishedAt": "2026-10-23T04:00:09Z",
-        "thumbnail": "https://i.ytimg.com/vi/oC6brLXQe4I/mqdefault.jpg",
-        "viewCount": 129440181,
-        "gain": 0,
-        "publishedAtText": "2026.10.23"
-      },
-      {
-        "videoId": "u_hpZueWI9g",
-        "title": "TREASURE - ‘SHOCK’ M/V",
-        "channelTitle": "TREASURE (트레저)",
-        "publishedAt": "2026-11-02T09:10:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/u_hpZueWI9g/mqdefault.jpg",
-        "viewCount": 113769254,
-        "gain": 0,
-        "publishedAtText": "2026.11.02"
-      },
-      {
-        "videoId": "nP1xjFX86Po",
-        "title": "IU '이 별로부터(Unknown Planet)' MV",
-        "channelTitle": "이지금 [IU Official]",
-        "publishedAt": "2026-09-15T14:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/nP1xjFX86Po/mqdefault.jpg",
-        "viewCount": 100626182,
-        "gain": 0,
-        "publishedAtText": "2026.09.15"
-      },
-      {
-        "videoId": "-5ZXrO_lYSA",
-        "title": "LISA - Tarantino (Official Music Video)",
-        "channelTitle": "LISAOfficialVEVO",
-        "publishedAt": "2026-10-23T04:00:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/-5ZXrO_lYSA/mqdefault.jpg",
-        "viewCount": 95024489,
-        "gain": 0,
-        "publishedAtText": "2026.10.23"
-      },
-      {
-        "videoId": "rz1B4B2yBZY",
-        "title": "Grand Theft Auto VI Launch Trailer",
-        "channelTitle": "Rockstar Games",
-        "publishedAt": "2026-10-15T13:00:26Z",
-        "thumbnail": "https://i.ytimg.com/vi/rz1B4B2yBZY/mqdefault.jpg",
-        "viewCount": 90862003,
-        "gain": 0,
-        "publishedAtText": "2026.10.15"
-      },
       {
         "videoId": "ICA0FzFn1eE",
         "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
         "channelTitle": "Red Chillies Entertainment",
         "publishedAt": "2026-12-15T06:45:15Z",
         "thumbnail": "https://i.ytimg.com/vi/ICA0FzFn1eE/mqdefault.jpg",
-        "viewCount": 79846533,
-        "gain": 0,
+        "viewCount": 88282568,
+        "gain": 8436035,
         "publishedAtText": "2026.12.15"
       },
       {
-        "videoId": "Mmw-PpWhKFg",
-        "title": "K/DA - FIRESTARTER ft. MIYEON and SOYEON of i-dle, Sophie Powers, Mimi Webb (Official Music Video)",
-        "channelTitle": "League of Legends",
-        "publishedAt": "2026-10-19T01:55:09Z",
-        "thumbnail": "https://i.ytimg.com/vi/Mmw-PpWhKFg/mqdefault.jpg",
-        "viewCount": 72514277,
-        "gain": 0,
-        "publishedAtText": "2026.10.19"
+        "videoId": "iUmHyeNfcXo",
+        "title": "Avengers: Doomsday | In Theaters December 18",
+        "channelTitle": "Marvel Entertainment",
+        "publishedAt": "2026-12-08T02:57:18Z",
+        "thumbnail": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
+        "viewCount": 17079890,
+        "gain": 1091982,
+        "publishedAtText": "2026.12.08"
+      },
+      {
+        "videoId": "FyS5dAywkEo",
+        "title": "LISA - SaWaDiKa (Official Music Video)",
+        "channelTitle": "LISAOfficialVEVO",
+        "publishedAt": "2026-09-04T00:00:05Z",
+        "thumbnail": "https://i.ytimg.com/vi/FyS5dAywkEo/mqdefault.jpg",
+        "viewCount": 272383998,
+        "gain": 970933,
+        "publishedAtText": "2026.09.04"
       },
       {
         "videoId": "V2V9-9VhYJo",
@@ -99,69 +39,19 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-10-26T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/V2V9-9VhYJo/mqdefault.jpg",
-        "viewCount": 69087805,
-        "gain": 0,
+        "viewCount": 69888495,
+        "gain": 800690,
         "publishedAtText": "2026.10.26"
       },
       {
-        "videoId": "RdUV9Ms5GM4",
-        "title": "IU 'Dear my crazy soulmate' MV",
-        "channelTitle": "이지금 [IU Official]",
-        "publishedAt": "2026-09-10T09:00:38Z",
-        "thumbnail": "https://i.ytimg.com/vi/RdUV9Ms5GM4/mqdefault.jpg",
-        "viewCount": 62236890,
-        "gain": 0,
-        "publishedAtText": "2026.09.10"
-      },
-      {
-        "videoId": "sf02ugzPFE4",
-        "title": "JISOO - CLICK (Official MV)",
-        "channelTitle": "JISOO",
-        "publishedAt": "2026-09-04T04:00:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/sf02ugzPFE4/mqdefault.jpg",
-        "viewCount": 59577943,
-        "gain": 0,
-        "publishedAtText": "2026.09.04"
-      },
-      {
-        "videoId": "rlYOsUfpi3M",
-        "title": "NEON",
-        "channelTitle": "A2O - Topic",
-        "publishedAt": "2026-10-13T09:03:52Z",
-        "thumbnail": "https://i.ytimg.com/vi/rlYOsUfpi3M/mqdefault.jpg",
-        "viewCount": 59137582,
-        "gain": 0,
-        "publishedAtText": "2026.10.13"
-      },
-      {
-        "videoId": "Lufa9QAFFeY",
-        "title": "ROSÉ - new trick (OFFICIAL MUSIC VIDEO)",
-        "channelTitle": "ROSÉ",
-        "publishedAt": "2026-09-17T23:00:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/Lufa9QAFFeY/mqdefault.jpg",
-        "viewCount": 58389186,
-        "gain": 0,
-        "publishedAtText": "2026.09.18"
-      },
-      {
-        "videoId": "mlFxxNsExJc",
-        "title": "Know My Name ft. True Damage (Official Music Video) | League of Legends Worlds 2026 Anthem",
-        "channelTitle": "League of Legends",
-        "publishedAt": "2026-10-09T00:55:10Z",
-        "thumbnail": "https://i.ytimg.com/vi/mlFxxNsExJc/mqdefault.jpg",
-        "viewCount": 48812717,
-        "gain": 0,
-        "publishedAtText": "2026.10.09"
-      },
-      {
-        "videoId": "iqQWCYMlMw0",
-        "title": "ATEEZ(에이티즈) - 'Drip' Official MV",
-        "channelTitle": "KQ ENTERTAINMENT",
-        "publishedAt": "2026-10-23T04:00:02Z",
-        "thumbnail": "https://i.ytimg.com/vi/iqQWCYMlMw0/mqdefault.jpg",
-        "viewCount": 46593207,
-        "gain": 0,
-        "publishedAtText": "2026.10.23"
+        "videoId": "12s3TIigzeI",
+        "title": "Love is Blind (Feat. Jung Kook of BTS)",
+        "channelTitle": "CODE KUNST - Topic",
+        "publishedAt": "2026-12-03T09:02:33Z",
+        "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
+        "viewCount": 16487077,
+        "gain": 633280,
+        "publishedAtText": "2026.12.03"
       },
       {
         "videoId": "hX9S94XsySk",
@@ -169,38 +59,8 @@
         "channelTitle": "The Weeknd",
         "publishedAt": "2026-11-12T16:00:33Z",
         "thumbnail": "https://i.ytimg.com/vi/hX9S94XsySk/mqdefault.jpg",
-        "viewCount": 43968191,
-        "gain": 0,
-        "publishedAtText": "2026.11.13"
-      },
-      {
-        "videoId": "JJx_WQXOeK0",
-        "title": "꿈꾸던 어른이 되었나요?",
-        "channelTitle": "MEOMURU - Topic",
-        "publishedAt": "2026-09-11T01:57:15Z",
-        "thumbnail": "https://i.ytimg.com/vi/JJx_WQXOeK0/mqdefault.jpg",
-        "viewCount": 43863675,
-        "gain": 0,
-        "publishedAtText": "2026.09.11"
-      },
-      {
-        "videoId": "Pksr9T8m_aA",
-        "title": "JISOO - ADDICTED (Official MV)",
-        "channelTitle": "JISOO",
-        "publishedAt": "2026-10-29T23:00:09Z",
-        "thumbnail": "https://i.ytimg.com/vi/Pksr9T8m_aA/mqdefault.jpg",
-        "viewCount": 41505332,
-        "gain": 0,
-        "publishedAtText": "2026.10.30"
-      },
-      {
-        "videoId": "SGovymtCzvA",
-        "title": "ATEEZ(에이티즈) - 'UP' Official MV",
-        "channelTitle": "KQ ENTERTAINMENT",
-        "publishedAt": "2026-11-13T05:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/SGovymtCzvA/mqdefault.jpg",
-        "viewCount": 37974500,
-        "gain": 0,
+        "viewCount": 44410280,
+        "gain": 442089,
         "publishedAtText": "2026.11.13"
       },
       {
@@ -209,19 +69,9 @@
         "channelTitle": "ILLIT - Topic",
         "publishedAt": "2026-10-26T09:00:33Z",
         "thumbnail": "https://i.ytimg.com/vi/qsqvJpOgrWw/mqdefault.jpg",
-        "viewCount": 37911295,
-        "gain": 0,
+        "viewCount": 38350048,
+        "gain": 438753,
         "publishedAtText": "2026.10.26"
-      },
-      {
-        "videoId": "M9G4guYg-i8",
-        "title": "TXT (투모로우바이투게더) 'Angel Bite' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-11-16T08:58:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/M9G4guYg-i8/mqdefault.jpg",
-        "viewCount": 35349499,
-        "gain": 0,
-        "publishedAtText": "2026.11.16"
       },
       {
         "videoId": "J77i-E_0JWg",
@@ -229,159 +79,79 @@
         "channelTitle": "LISAOfficialVEVO",
         "publishedAt": "2026-09-11T19:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/J77i-E_0JWg/mqdefault.jpg",
-        "viewCount": 34772304,
-        "gain": 0,
+        "viewCount": 35207468,
+        "gain": 435164,
         "publishedAtText": "2026.09.12"
       },
       {
-        "videoId": "pey3E47eSc8",
-        "title": "RESCENE (리센느) 'With' Official MV",
-        "channelTitle": "RESCENE",
-        "publishedAt": "2026-11-03T09:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/pey3E47eSc8/mqdefault.jpg",
-        "viewCount": 34478040,
-        "gain": 0,
-        "publishedAtText": "2026.11.03"
+        "videoId": "sKFa7vLgnfc",
+        "title": "똑부러지는 강지영 조금 모자란 장성규 #강지영 #장성규 #예능",
+        "channelTitle": "예능다락방",
+        "publishedAt": "2026-12-16T09:17:17Z",
+        "thumbnail": "https://i.ytimg.com/vi/sKFa7vLgnfc/mqdefault.jpg",
+        "viewCount": 387308,
+        "gain": 387118,
+        "publishedAtText": "2026.12.16"
       },
       {
-        "videoId": "rsNhWkC4neE",
-        "title": "IVE 아이브 'Looks Can Kill' MV",
-        "channelTitle": "STARSHIP",
-        "publishedAt": "2026-10-19T09:00:05Z",
-        "thumbnail": "https://i.ytimg.com/vi/rsNhWkC4neE/mqdefault.jpg",
-        "viewCount": 34202539,
-        "gain": 0,
+        "videoId": "JJx_WQXOeK0",
+        "title": "꿈꾸던 어른이 되었나요?",
+        "channelTitle": "MEOMURU - Topic",
+        "publishedAt": "2026-09-11T01:57:15Z",
+        "thumbnail": "https://i.ytimg.com/vi/JJx_WQXOeK0/mqdefault.jpg",
+        "viewCount": 44200135,
+        "gain": 336460,
+        "publishedAtText": "2026.09.11"
+      },
+      {
+        "videoId": "-5ZXrO_lYSA",
+        "title": "LISA - Tarantino (Official Music Video)",
+        "channelTitle": "LISAOfficialVEVO",
+        "publishedAt": "2026-10-23T04:00:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/-5ZXrO_lYSA/mqdefault.jpg",
+        "viewCount": 95344673,
+        "gain": 320184,
+        "publishedAtText": "2026.10.23"
+      },
+      {
+        "videoId": "Mmw-PpWhKFg",
+        "title": "K/DA - FIRESTARTER ft. MIYEON and SOYEON of i-dle, Sophie Powers, Mimi Webb (Official Music Video)",
+        "channelTitle": "League of Legends",
+        "publishedAt": "2026-10-19T01:55:09Z",
+        "thumbnail": "https://i.ytimg.com/vi/Mmw-PpWhKFg/mqdefault.jpg",
+        "viewCount": 72828493,
+        "gain": 314216,
         "publishedAtText": "2026.10.19"
       },
       {
-        "videoId": "nxdxwZztGj0",
-        "title": "I’m gonna TOESA (Narr. KIAN84)",
-        "channelTitle": "SOYEON - Topic",
-        "publishedAt": "2026-09-07T09:04:51Z",
-        "thumbnail": "https://i.ytimg.com/vi/nxdxwZztGj0/mqdefault.jpg",
-        "viewCount": 33083373,
-        "gain": 0,
-        "publishedAtText": "2026.09.07"
-      },
-      {
-        "videoId": "7mDDM0eBWR0",
-        "title": "소연 (SOYEON) '퇴사할게여 (Narr. 기안84)' Official Music Video",
-        "channelTitle": "i-dle (아이들)",
-        "publishedAt": "2026-09-07T09:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/7mDDM0eBWR0/mqdefault.jpg",
-        "viewCount": 32923265,
-        "gain": 0,
-        "publishedAtText": "2026.09.07"
-      },
-      {
-        "videoId": "8aKR2Ho--5k",
-        "title": "MEOVV(미야오) - ‘GO HARD’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-10-12T08:59:59Z",
-        "thumbnail": "https://i.ytimg.com/vi/8aKR2Ho--5k/mqdefault.jpg",
-        "viewCount": 31829648,
-        "gain": 0,
-        "publishedAtText": "2026.10.12"
-      },
-      {
-        "videoId": "wG7pnZttup8",
-        "title": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
-        "channelTitle": "SMTOWN",
-        "publishedAt": "2026-11-09T09:00:20Z",
-        "thumbnail": "https://i.ytimg.com/vi/wG7pnZttup8/mqdefault.jpg",
-        "viewCount": 28884189,
-        "gain": 0,
-        "publishedAtText": "2026.11.09"
-      },
-      {
-        "videoId": "roHWN9fL2SM",
-        "title": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-10-19T09:00:04Z",
-        "thumbnail": "https://i.ytimg.com/vi/roHWN9fL2SM/mqdefault.jpg",
-        "viewCount": 28502049,
-        "gain": 0,
-        "publishedAtText": "2026.10.19"
-      },
-      {
-        "videoId": "0JQ9k6kcKVs",
-        "title": "NAYEON “BABY ANGEL” M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-11-20T05:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/0JQ9k6kcKVs/mqdefault.jpg",
-        "viewCount": 26358227,
-        "gain": 0,
-        "publishedAtText": "2026.11.20"
-      },
-      {
-        "videoId": "dE_Ro8Sac2M",
-        "title": "ENHYPEN (엔하이픈) 'I Want You' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-11-13T14:57:11Z",
-        "thumbnail": "https://i.ytimg.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
-        "viewCount": 26224425,
-        "gain": 0,
-        "publishedAtText": "2026.11.13"
-      },
-      {
-        "videoId": "xIlFjHHUfI0",
-        "title": "NCT WISH 엔시티 위시 'I SPY' MV",
-        "channelTitle": "SMTOWN",
-        "publishedAt": "2026-10-12T09:00:13Z",
-        "thumbnail": "https://i.ytimg.com/vi/xIlFjHHUfI0/mqdefault.jpg",
-        "viewCount": 25751671,
-        "gain": 0,
-        "publishedAtText": "2026.10.12"
-      },
-      {
-        "videoId": "KGK2KZOFAPE",
-        "title": "A2O LITE - NEON Official Video",
-        "channelTitle": "STONE MUSIC",
-        "publishedAt": "2026-10-13T09:00:16Z",
-        "thumbnail": "https://i.ytimg.com/vi/KGK2KZOFAPE/mqdefault.jpg",
-        "viewCount": 24506379,
-        "gain": 0,
+        "videoId": "rlYOsUfpi3M",
+        "title": "NEON",
+        "channelTitle": "A2O - Topic",
+        "publishedAt": "2026-10-13T09:03:52Z",
+        "thumbnail": "https://i.ytimg.com/vi/rlYOsUfpi3M/mqdefault.jpg",
+        "viewCount": 59444340,
+        "gain": 306758,
         "publishedAtText": "2026.10.13"
       },
       {
-        "videoId": "F-NcvXY8_vU",
-        "title": "&TEAM 'Mark on Me' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-09-08T08:59:59Z",
-        "thumbnail": "https://i.ytimg.com/vi/F-NcvXY8_vU/mqdefault.jpg",
-        "viewCount": 24271085,
-        "gain": 0,
-        "publishedAtText": "2026.09.08"
+        "videoId": "8OKj5R-9u_c",
+        "title": "현혹 | 메인 예고편 | 디즈니+",
+        "channelTitle": "Disney Plus Korea 디즈니 플러스 코리아",
+        "publishedAt": "2026-12-15T00:00:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/8OKj5R-9u_c/mqdefault.jpg",
+        "viewCount": 1049944,
+        "gain": 293569,
+        "publishedAtText": "2026.12.15"
       },
       {
-        "videoId": "fjlgz-JdthU",
-        "title": "बहन के ससुराल में भाई 😜🤪 Comedy Shorts #viral #shorts #trending #comedy #youtubeshorts",
-        "channelTitle": "Keshav Shashi Vlogs",
-        "publishedAt": "2026-10-01T09:46:21Z",
-        "thumbnail": "https://i.ytimg.com/vi/fjlgz-JdthU/mqdefault.jpg",
-        "viewCount": 24155763,
-        "gain": 0,
-        "publishedAtText": "2026.10.01"
-      },
-      {
-        "videoId": "UfNu7pcR0e8",
-        "title": "Avengers: Doomsday | In Theaters December 18",
-        "channelTitle": "Marvel Entertainment",
-        "publishedAt": "2026-10-25T00:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/UfNu7pcR0e8/mqdefault.jpg",
-        "viewCount": 22741217,
-        "gain": 0,
-        "publishedAtText": "2026.10.25"
-      },
-      {
-        "videoId": "A_H1EH6p4A0",
-        "title": "CL - ‘ICONIC’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-11-20T08:59:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/A_H1EH6p4A0/mqdefault.jpg",
-        "viewCount": 21356109,
-        "gain": 0,
-        "publishedAtText": "2026.11.20"
+        "videoId": "iqQWCYMlMw0",
+        "title": "ATEEZ(에이티즈) - 'Drip' Official MV",
+        "channelTitle": "KQ ENTERTAINMENT",
+        "publishedAt": "2026-10-23T04:00:02Z",
+        "thumbnail": "https://i.ytimg.com/vi/iqQWCYMlMw0/mqdefault.jpg",
+        "viewCount": 46872411,
+        "gain": 279204,
+        "publishedAtText": "2026.10.23"
       },
       {
         "videoId": "BQmJMrhHOK0",
@@ -389,49 +159,29 @@
         "channelTitle": "Brawl Stars",
         "publishedAt": "2026-12-12T08:00:00Z",
         "thumbnail": "https://i.ytimg.com/vi/BQmJMrhHOK0/mqdefault.jpg",
-        "viewCount": 20434347,
-        "gain": 0,
+        "viewCount": 20673611,
+        "gain": 239264,
         "publishedAtText": "2026.12.12"
       },
       {
-        "videoId": "Y1Lah0BM0KQ",
-        "title": "LE SSERAFIM (르세라핌) 'Made My Night' OFFICIAL MV with OVERWATCH",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-09-10T14:58:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/Y1Lah0BM0KQ/mqdefault.jpg",
-        "viewCount": 19989931,
-        "gain": 0,
-        "publishedAtText": "2026.09.10"
+        "videoId": "GUTOE2YiZZk",
+        "title": "'SLL 최약체?' 교톰사고팀 드디어 대회 출격｜SLL EP.12",
+        "channelTitle": "튜브김민교",
+        "publishedAt": "2026-12-15T23:18:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/GUTOE2YiZZk/mqdefault.jpg",
+        "viewCount": 586728,
+        "gain": 227702,
+        "publishedAtText": "2026.12.16"
       },
       {
-        "videoId": "D-EgFgTJOgk",
-        "title": "Help find Gus! (Brawl Stars Animation)",
-        "channelTitle": "Brawl Stars",
-        "publishedAt": "2026-10-01T08:00:30Z",
-        "thumbnail": "https://i.ytimg.com/vi/D-EgFgTJOgk/mqdefault.jpg",
-        "viewCount": 19678231,
-        "gain": 0,
-        "publishedAtText": "2026.10.01"
-      },
-      {
-        "videoId": "3MPUCncZBR0",
-        "title": "TWS (투어스) '내 이름을 불러줘' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-11-02T08:58:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/3MPUCncZBR0/mqdefault.jpg",
-        "viewCount": 19143086,
-        "gain": 0,
-        "publishedAtText": "2026.11.02"
-      },
-      {
-        "videoId": "IHIt9S2DWcQ",
-        "title": "Dear my crazy soulmate",
-        "channelTitle": "IU - Topic",
-        "publishedAt": "2026-09-10T09:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/IHIt9S2DWcQ/mqdefault.jpg",
-        "viewCount": 19069617,
-        "gain": 0,
-        "publishedAtText": "2026.09.10"
+        "videoId": "KGK2KZOFAPE",
+        "title": "A2O LITE - NEON Official Video",
+        "channelTitle": "STONE MUSIC",
+        "publishedAt": "2026-10-13T09:00:16Z",
+        "thumbnail": "https://i.ytimg.com/vi/KGK2KZOFAPE/mqdefault.jpg",
+        "viewCount": 24728730,
+        "gain": 222351,
+        "publishedAtText": "2026.10.13"
       },
       {
         "videoId": "7bU4ojt7WGU",
@@ -439,329 +189,19 @@
         "channelTitle": "MovieGasm‍․com",
         "publishedAt": "2026-10-24T21:55:04Z",
         "thumbnail": "https://i.ytimg.com/vi/7bU4ojt7WGU/mqdefault.jpg",
-        "viewCount": 18752456,
-        "gain": 0,
+        "viewCount": 18970426,
+        "gain": 217970,
         "publishedAtText": "2026.10.25"
       },
       {
-        "videoId": "Cu6JU-kNmOU",
-        "title": "LNGSHOT - 'Masterpiece' Official Music Video",
-        "channelTitle": "MORE VISION",
-        "publishedAt": "2026-10-21T09:00:05Z",
-        "thumbnail": "https://i.ytimg.com/vi/Cu6JU-kNmOU/mqdefault.jpg",
-        "viewCount": 18320585,
-        "gain": 0,
-        "publishedAtText": "2026.10.21"
-      },
-      {
-        "videoId": "lQ-w9M447w0",
-        "title": "ALLDAY PROJECT - ‘CRASH’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-09-28T09:00:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/lQ-w9M447w0/mqdefault.jpg",
-        "viewCount": 18079649,
-        "gain": 0,
-        "publishedAtText": "2026.09.28"
-      },
-      {
-        "videoId": "TBmE7m0yEwY",
-        "title": "PLAVE 'Star Trace' M/V",
-        "channelTitle": "PLAVE 플레이브",
-        "publishedAt": "2026-10-12T09:00:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/TBmE7m0yEwY/mqdefault.jpg",
-        "viewCount": 17463555,
-        "gain": 0,
-        "publishedAtText": "2026.10.12"
-      },
-      {
-        "videoId": "oAwzFFEYm38",
-        "title": "Girls' Generation-HRS 소녀시대-효리수 'Skibidi' Performance Video",
-        "channelTitle": "SMTOWN",
-        "publishedAt": "2026-08-31T09:00:11Z",
-        "thumbnail": "https://i.ytimg.com/vi/oAwzFFEYm38/mqdefault.jpg",
-        "viewCount": 17443674,
-        "gain": 0,
-        "publishedAtText": "2026.08.31"
-      },
-      {
-        "videoId": "rodFpxo7wkE",
-        "title": "With",
-        "channelTitle": "RESCENE - Topic",
-        "publishedAt": "2026-11-03T09:05:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/rodFpxo7wkE/mqdefault.jpg",
-        "viewCount": 17030429,
-        "gain": 0,
-        "publishedAtText": "2026.11.03"
-      },
-      {
-        "videoId": "UuoYKHIYq4Q",
-        "title": "ALL(H)OURS (올아워즈) ‘DANG DANG’ Official M/V",
-        "channelTitle": "올아워즈 ALL(H)OURS ",
-        "publishedAt": "2026-09-10T09:00:12Z",
-        "thumbnail": "https://i.ytimg.com/vi/UuoYKHIYq4Q/mqdefault.jpg",
-        "viewCount": 16896838,
-        "gain": 0,
-        "publishedAtText": "2026.09.10"
-      },
-      {
-        "videoId": "eJXL4-4m5nY",
-        "title": "BTS (방탄소년단) ‘Merry Go Round’ Official MV",
-        "channelTitle": "BANGTANTV",
-        "publishedAt": "2026-09-25T15:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/eJXL4-4m5nY/mqdefault.jpg",
-        "viewCount": 16628811,
-        "gain": 0,
-        "publishedAtText": "2026.09.26"
-      },
-      {
-        "videoId": "x8jAY2CoOBg",
-        "title": "If The Sun Burns Out Tonight ft. Grabbitz, Oli Sykes, Courtney LaPlante // VALORANT Champions 2026",
-        "channelTitle": "VALORANT",
-        "publishedAt": "2026-09-16T12:35:26Z",
-        "thumbnail": "https://i.ytimg.com/vi/x8jAY2CoOBg/mqdefault.jpg",
-        "viewCount": 16462655,
-        "gain": 0,
-        "publishedAtText": "2026.09.16"
-      },
-      {
-        "videoId": "iNMvUYjaieA",
-        "title": "EVAN (에반) 'Death of Me' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-09-07T08:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/iNMvUYjaieA/mqdefault.jpg",
-        "viewCount": 16240068,
-        "gain": 0,
-        "publishedAtText": "2026.09.07"
-      },
-      {
-        "videoId": "iUmHyeNfcXo",
-        "title": "Avengers: Doomsday | In Theaters December 18",
-        "channelTitle": "Marvel Entertainment",
-        "publishedAt": "2026-12-08T02:57:18Z",
-        "thumbnail": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
-        "viewCount": 15987908,
-        "gain": 0,
-        "publishedAtText": "2026.12.08"
-      },
-      {
-        "videoId": "12s3TIigzeI",
-        "title": "Love is Blind (Feat. Jung Kook of BTS)",
-        "channelTitle": "CODE KUNST - Topic",
-        "publishedAt": "2026-12-03T09:02:33Z",
-        "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
-        "viewCount": 15853797,
-        "gain": 0,
-        "publishedAtText": "2026.12.03"
-      },
-      {
-        "videoId": "hMapmHG0nIs",
-        "title": "skibidi toilet 83 (part 2)",
-        "channelTitle": "skibidi",
-        "publishedAt": "2026-11-20T14:30:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/hMapmHG0nIs/mqdefault.jpg",
-        "viewCount": 15837707,
-        "gain": 0,
-        "publishedAtText": "2026.11.20"
-      },
-      {
-        "videoId": "dND8ysuZqlA",
-        "title": "JISOO - ‘ADDICTED’ DANCE PERFORMANCE VIDEO",
-        "channelTitle": "JISOO",
-        "publishedAt": "2026-11-05T12:00:20Z",
-        "thumbnail": "https://i.ytimg.com/vi/dND8ysuZqlA/mqdefault.jpg",
-        "viewCount": 15832148,
-        "gain": 0,
-        "publishedAtText": "2026.11.05"
-      },
-      {
-        "videoId": "RgkoXU4BlOE",
-        "title": "RIIZE 라이즈 'Insomnia' MV",
-        "channelTitle": "SMTOWN",
-        "publishedAt": "2026-10-25T15:00:04Z",
-        "thumbnail": "https://i.ytimg.com/vi/RgkoXU4BlOE/mqdefault.jpg",
-        "viewCount": 15816924,
-        "gain": 0,
-        "publishedAtText": "2026.10.26"
-      },
-      {
-        "videoId": "eOj92mF0-Eo",
-        "title": "TXT (투모로우바이투게더) 'Angel Bite' Performance Film",
-        "channelTitle": "TOMORROW X TOGETHER OFFICIAL",
-        "publishedAt": "2026-11-19T12:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/eOj92mF0-Eo/mqdefault.jpg",
-        "viewCount": 15732226,
-        "gain": 0,
-        "publishedAtText": "2026.11.19"
-      },
-      {
-        "videoId": "hdwGWGSfABA",
-        "title": "정한X조슈아 (SEVENTEEN) '12 o'clock' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-10-19T08:58:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/hdwGWGSfABA/mqdefault.jpg",
-        "viewCount": 15701036,
-        "gain": 0,
-        "publishedAtText": "2026.10.19"
-      },
-      {
-        "videoId": "3bLurEgiD0c",
-        "title": "KickFlip(킥플립) \"미완성(Puzzle Piece)\" M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-09-27T15:00:09Z",
-        "thumbnail": "https://i.ytimg.com/vi/3bLurEgiD0c/mqdefault.jpg",
-        "viewCount": 14565845,
-        "gain": 0,
-        "publishedAtText": "2026.09.28"
-      },
-      {
-        "videoId": "6ruo4VVRjvo",
-        "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE",
-        "channelTitle": "ILLIT",
-        "publishedAt": "2026-10-22T09:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/6ruo4VVRjvo/mqdefault.jpg",
-        "viewCount": 14235858,
-        "gain": 0,
-        "publishedAtText": "2026.10.22"
-      },
-      {
-        "videoId": "uwfa-gyubSg",
-        "title": "KATSEYE - Hootie Frutti (Live from Saturday Night Live)",
-        "channelTitle": "KATSEYEVEVO",
-        "publishedAt": "2026-09-27T06:57:47Z",
-        "thumbnail": "https://i.ytimg.com/vi/uwfa-gyubSg/mqdefault.jpg",
-        "viewCount": 14100134,
-        "gain": 0,
-        "publishedAtText": "2026.09.27"
-      },
-      {
-        "videoId": "SJVmeJaS44s",
-        "title": "Harry Potter and the Philosopher's Stone | Official Teaser Trailer | HBO Max",
-        "channelTitle": "Harry Potter",
-        "publishedAt": "2026-09-02T15:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/SJVmeJaS44s/mqdefault.jpg",
-        "viewCount": 14056493,
-        "gain": 0,
-        "publishedAtText": "2026.09.03"
-      },
-      {
-        "videoId": "qxxOgqxosds",
-        "title": "Skibidi",
-        "channelTitle": "Girls' Generation-HRS - Topic",
-        "publishedAt": "2026-08-31T09:03:28Z",
-        "thumbnail": "https://i.ytimg.com/vi/qxxOgqxosds/mqdefault.jpg",
-        "viewCount": 13803433,
-        "gain": 0,
-        "publishedAtText": "2026.08.31"
-      },
-      {
-        "videoId": "1Qx6ktR3CEk",
-        "title": "ALLDAY PROJECT - ‘TALK’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-09-21T09:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/1Qx6ktR3CEk/mqdefault.jpg",
-        "viewCount": 13733943,
-        "gain": 0,
-        "publishedAtText": "2026.09.21"
-      },
-      {
-        "videoId": "IQI2qaqHFlg",
-        "title": "GiiiRIP",
-        "channelTitle": "BIGBANG - Topic",
-        "publishedAt": "2026-11-20T05:02:15Z",
-        "thumbnail": "https://i.ytimg.com/vi/IQI2qaqHFlg/mqdefault.jpg",
-        "viewCount": 13633677,
-        "gain": 0,
-        "publishedAtText": "2026.11.20"
-      },
-      {
-        "videoId": "javQvZ0ADx0",
-        "title": "skibidi toilet 82",
-        "channelTitle": "skibidi",
-        "publishedAt": "2026-10-09T14:00:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/javQvZ0ADx0/mqdefault.jpg",
-        "viewCount": 13350695,
-        "gain": 0,
-        "publishedAtText": "2026.10.09"
-      },
-      {
-        "videoId": "0aITySxhz9g",
-        "title": "KickFlip(킥플립) \"Kick Off The Wall (Feat. iann dior)\" M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-10-06T09:00:05Z",
-        "thumbnail": "https://i.ytimg.com/vi/0aITySxhz9g/mqdefault.jpg",
-        "viewCount": 13237528,
-        "gain": 0,
-        "publishedAtText": "2026.10.06"
-      },
-      {
-        "videoId": "pe-rk1ekb4w",
-        "title": "CHAERYEONG “Lovesick” M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-11-09T08:58:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/pe-rk1ekb4w/mqdefault.jpg",
-        "viewCount": 12812475,
-        "gain": 0,
-        "publishedAtText": "2026.11.09"
-      },
-      {
-        "videoId": "g-ENGtJe6Ag",
-        "title": "꼰대의 강요를 젠틀하게 거절하는 덱스 #덱스 #예능레전드 #예능",
-        "channelTitle": "아우성",
-        "publishedAt": "2026-09-25T06:47:48Z",
-        "thumbnail": "https://i.ytimg.com/vi/g-ENGtJe6Ag/mqdefault.jpg",
-        "viewCount": 12677863,
-        "gain": 0,
-        "publishedAtText": "2026.09.25"
-      },
-      {
-        "videoId": "3RwRrxiG5j4",
-        "title": "IU 'Dear my crazy soulmate' Live Clip",
-        "channelTitle": "이지금 [IU Official]",
-        "publishedAt": "2026-09-23T09:00:38Z",
-        "thumbnail": "https://i.ytimg.com/vi/3RwRrxiG5j4/mqdefault.jpg",
-        "viewCount": 12549832,
-        "gain": 0,
-        "publishedAtText": "2026.09.23"
-      },
-      {
-        "videoId": "WI4__7z_dJw",
-        "title": "BOYNEXTDOOR (보이넥스트도어) 'ANIMAL' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-09-28T08:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/WI4__7z_dJw/mqdefault.jpg",
-        "viewCount": 12510078,
-        "gain": 0,
-        "publishedAtText": "2026.09.28"
-      },
-      {
-        "videoId": "W-D8GSXg1W8",
-        "title": "ENHYPEN (엔하이픈) 'Bloody Paradise' Official Performance MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-08-31T13:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/W-D8GSXg1W8/mqdefault.jpg",
-        "viewCount": 12273552,
-        "gain": 0,
-        "publishedAtText": "2026.08.31"
-      },
-      {
-        "videoId": "t6ySEQzL1yE",
-        "title": "Gus's Origin Story! (Brawl Stars Animation)",
-        "channelTitle": "Brawl Stars",
-        "publishedAt": "2026-11-02T08:00:26Z",
-        "thumbnail": "https://i.ytimg.com/vi/t6ySEQzL1yE/mqdefault.jpg",
-        "viewCount": 12200070,
-        "gain": 0,
-        "publishedAtText": "2026.11.02"
-      },
-      {
-        "videoId": "EIc13cn7tWo",
-        "title": "Nostalgia",
-        "channelTitle": "BIG Naughty - Topic",
-        "publishedAt": "2026-08-31T09:02:12Z",
-        "thumbnail": "https://i.ytimg.com/vi/EIc13cn7tWo/mqdefault.jpg",
-        "viewCount": 11816734,
-        "gain": 0,
-        "publishedAtText": "2026.08.31"
+        "videoId": "GScAbgE4dho",
+        "title": "흔한 일상이라는 투수의 반사신경 #야구 #투수 #스포츠",
+        "channelTitle": "집쭝",
+        "publishedAt": "2026-12-16T01:42:51Z",
+        "thumbnail": "https://i.ytimg.com/vi/GScAbgE4dho/mqdefault.jpg",
+        "viewCount": 331929,
+        "gain": 213082,
+        "publishedAtText": "2026.12.16"
       },
       {
         "videoId": "e07HktRsbKk",
@@ -769,149 +209,199 @@
         "channelTitle": "skibidi",
         "publishedAt": "2026-12-04T15:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/e07HktRsbKk/mqdefault.jpg",
-        "viewCount": 11453617,
-        "gain": 0,
+        "viewCount": 11648553,
+        "gain": 194936,
         "publishedAtText": "2026.12.05"
       },
       {
-        "videoId": "fmanzOmbzI4",
-        "title": "Most Viewed YouTube Shorts! *VIRAL*",
-        "channelTitle": "Stay Wild Reacts",
-        "publishedAt": "2026-08-28T14:00:30Z",
-        "thumbnail": "https://i.ytimg.com/vi/fmanzOmbzI4/mqdefault.jpg",
-        "viewCount": 11054293,
-        "gain": 0,
-        "publishedAtText": "2026.08.28"
-      },
-      {
-        "videoId": "Qur6sgmPApg",
-        "title": "중국산 생수? \"처음 안 사실\".. 라벨 있고 없고, 이런 이유가 / SBS / 모아보는 뉴스",
-        "channelTitle": "SBS 뉴스",
-        "publishedAt": "2026-09-20T06:00:33Z",
-        "thumbnail": "https://i.ytimg.com/vi/Qur6sgmPApg/mqdefault.jpg",
-        "viewCount": 10792064,
-        "gain": 0,
-        "publishedAtText": "2026.09.20"
-      },
-      {
-        "videoId": "ezRoEK2ttw0",
-        "title": "IU '이 별로부터(Unknown Planet)' Live Clip",
-        "channelTitle": "이지금 [IU Official]",
-        "publishedAt": "2026-09-17T09:00:13Z",
-        "thumbnail": "https://i.ytimg.com/vi/ezRoEK2ttw0/mqdefault.jpg",
-        "viewCount": 10743033,
-        "gain": 0,
-        "publishedAtText": "2026.09.17"
-      },
-      {
-        "videoId": "jvnKh_znwuE",
-        "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
-        "channelTitle": "IGN",
-        "publishedAt": "2026-12-04T23:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/jvnKh_znwuE/mqdefault.jpg",
-        "viewCount": 10581307,
-        "gain": 0,
-        "publishedAtText": "2026.12.05"
-      },
-      {
-        "videoId": "10_1vuZAeP0",
-        "title": "Xdinary Heroes(엑스디너리 히어로즈) \"Obsessed with Youth\" M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-10-12T09:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/10_1vuZAeP0/mqdefault.jpg",
-        "viewCount": 10450944,
-        "gain": 0,
-        "publishedAtText": "2026.10.12"
-      },
-      {
-        "videoId": "avtRda5IgeY",
-        "title": "Nintendo Direct 2026.9.9",
-        "channelTitle": "Nintendo 公式チャンネル",
-        "publishedAt": "2026-09-09T15:25:38Z",
-        "thumbnail": "https://i.ytimg.com/vi/avtRda5IgeY/mqdefault.jpg",
-        "viewCount": 9652976,
-        "gain": 0,
-        "publishedAtText": "2026.09.10"
-      },
-      {
-        "videoId": "yRJ1Bp29jPA",
-        "title": "리트냥이 검정 노쇼에 세상이 무너진 리트강사 #이진우 #리트 #수능 #예능레전드 #예능",
-        "channelTitle": "이슈모음집",
-        "publishedAt": "2026-11-19T04:28:36Z",
-        "thumbnail": "https://i.ytimg.com/vi/yRJ1Bp29jPA/mqdefault.jpg",
-        "viewCount": 9389616,
-        "gain": 0,
-        "publishedAtText": "2026.11.19"
-      },
-      {
-        "videoId": "3gkSzjp-aoY",
-        "title": "Mili - Rendezvous [Limbus Company]",
-        "channelTitle": "Mili",
-        "publishedAt": "2026-10-04T11:00:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/3gkSzjp-aoY/mqdefault.jpg",
-        "viewCount": 9366684,
-        "gain": 0,
-        "publishedAtText": "2026.10.04"
-      },
-      {
-        "videoId": "lwv20vuXawY",
-        "title": "아시안게임 기념!성형으로 인생이 180도 바뀐 한국 스포츠스타TOP10",
-        "channelTitle": "모든정보통",
-        "publishedAt": "2026-09-29T00:32:29Z",
-        "thumbnail": "https://i.ytimg.com/vi/lwv20vuXawY/mqdefault.jpg",
-        "viewCount": 9285547,
-        "gain": 0,
-        "publishedAtText": "2026.09.29"
-      },
-      {
-        "videoId": "MbTOws2vn3k",
-        "title": "Meet Vince and his family! (Brawl Stars Animation)",
-        "channelTitle": "Brawl Stars",
-        "publishedAt": "2026-10-19T07:59:54Z",
-        "thumbnail": "https://i.ytimg.com/vi/MbTOws2vn3k/mqdefault.jpg",
-        "viewCount": 9235043,
-        "gain": 0,
+        "videoId": "rsNhWkC4neE",
+        "title": "IVE 아이브 'Looks Can Kill' MV",
+        "channelTitle": "STARSHIP",
+        "publishedAt": "2026-10-19T09:00:05Z",
+        "thumbnail": "https://i.ytimg.com/vi/rsNhWkC4neE/mqdefault.jpg",
+        "viewCount": 34381361,
+        "gain": 178822,
         "publishedAtText": "2026.10.19"
       },
       {
-        "videoId": "FNbT75NoaAI",
-        "title": "JACK - J97 | HOA TRONG ĐÁ | Official Music Video - Album TAM THÁI TỬ - Track No.1",
-        "channelTitle": "J97",
-        "publishedAt": "2026-08-29T13:30:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/FNbT75NoaAI/mqdefault.jpg",
-        "viewCount": 8904000,
-        "gain": 0,
-        "publishedAtText": "2026.08.29"
+        "videoId": "l2hgLYbBNhE",
+        "title": "That one Short heighted friend 👧🏼 #shorts #sejalgabashorts #ytshorts",
+        "channelTitle": "Sejal Gaba",
+        "publishedAt": "2026-11-01T09:51:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/l2hgLYbBNhE/mqdefault.jpg",
+        "viewCount": 137749097,
+        "gain": 175526,
+        "publishedAtText": "2026.11.01"
       },
       {
-        "videoId": "KQM9hYlMXsI",
-        "title": "ALLDAY PROJECT - ‘DO IT LIKE THIS’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-09-24T09:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/KQM9hYlMXsI/mqdefault.jpg",
-        "viewCount": 8870568,
-        "gain": 0,
-        "publishedAtText": "2026.09.24"
+        "videoId": "oC6brLXQe4I",
+        "title": "BABYMONSTER - 'DESERVE' M/V",
+        "channelTitle": "BABYMONSTER",
+        "publishedAt": "2026-10-23T04:00:09Z",
+        "thumbnail": "https://i.ytimg.com/vi/oC6brLXQe4I/mqdefault.jpg",
+        "viewCount": 129610604,
+        "gain": 170423,
+        "publishedAtText": "2026.10.23"
       },
       {
-        "videoId": "v_71o1VU28o",
-        "title": "Crush (크러쉬) - 삐그덕 Live with 조이 (JOY)",
-        "channelTitle": "Crush",
-        "publishedAt": "2026-11-11T12:26:46Z",
-        "thumbnail": "https://i.ytimg.com/vi/v_71o1VU28o/mqdefault.jpg",
-        "viewCount": 8822427,
-        "gain": 0,
-        "publishedAtText": "2026.11.11"
+        "videoId": "mvNRJbHzzRc",
+        "title": "게임 안 끄는 아이, 코드부터 뽑아야 할까?",
+        "channelTitle": "벌스이즈",
+        "publishedAt": "2026-12-16T09:00:20Z",
+        "thumbnail": "https://i.ytimg.com/vi/mvNRJbHzzRc/mqdefault.jpg",
+        "viewCount": 170383,
+        "gain": 167582,
+        "publishedAtText": "2026.12.16"
       },
       {
-        "videoId": "gKKPgJYyFVA",
-        "title": "제품명 시원하게 공개…소비자 환호 터졌다 / SBS / 모아보는 뉴스",
-        "channelTitle": "SBS 뉴스",
-        "publishedAt": "2026-08-23T00:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/gKKPgJYyFVA/mqdefault.jpg",
-        "viewCount": 8761754,
-        "gain": 0,
-        "publishedAtText": "2026.08.23"
+        "videoId": "BvEkqxUfg5o",
+        "title": "와..ㅅㅂ....시리즈 최초로 죽는다고....!?💥ㅁㅊ...과거 떡밥 개미쳤다...ㄷㄷㄷ💥《범죄도시5 런칭 예고편 리뷰》",
+        "channelTitle": "시네마보이",
+        "publishedAt": "2026-12-14T13:13:10Z",
+        "thumbnail": "https://i.ytimg.com/vi/BvEkqxUfg5o/mqdefault.jpg",
+        "viewCount": 1123149,
+        "gain": 163230,
+        "publishedAtText": "2026.12.14"
+      },
+      {
+        "videoId": "TShC1US4-vw",
+        "title": "[왕을 찾아서] 티저 예고편 공개👑",
+        "channelTitle": "바이포엠스튜디오 BY4M STUDIO",
+        "publishedAt": "2026-12-15T23:00:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/TShC1US4-vw/mqdefault.jpg",
+        "viewCount": 237952,
+        "gain": 160210,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "tfPPEh8To1o",
+        "title": "[반지의 제왕: 골룸 사냥] 티저 예고편",
+        "channelTitle": "Warner Bros. Korea",
+        "publishedAt": "2026-12-14T17:00:31Z",
+        "thumbnail": "https://i.ytimg.com/vi/tfPPEh8To1o/mqdefault.jpg",
+        "viewCount": 1473307,
+        "gain": 158718,
+        "publishedAtText": "2026.12.15"
+      },
+      {
+        "videoId": "Zej8JJnlNKs",
+        "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+        "channelTitle": "매드무비 : MadMovie",
+        "publishedAt": "2026-12-14T07:05:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/Zej8JJnlNKs/mqdefault.jpg",
+        "viewCount": 1994715,
+        "gain": 146241,
+        "publishedAtText": "2026.12.14"
+      },
+      {
+        "videoId": "rodFpxo7wkE",
+        "title": "With",
+        "channelTitle": "RESCENE - Topic",
+        "publishedAt": "2026-11-03T09:05:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/rodFpxo7wkE/mqdefault.jpg",
+        "viewCount": 17162815,
+        "gain": 132386,
+        "publishedAtText": "2026.11.03"
+      },
+      {
+        "videoId": "IQI2qaqHFlg",
+        "title": "GiiiRIP",
+        "channelTitle": "BIGBANG - Topic",
+        "publishedAt": "2026-11-20T05:02:15Z",
+        "thumbnail": "https://i.ytimg.com/vi/IQI2qaqHFlg/mqdefault.jpg",
+        "viewCount": 13764715,
+        "gain": 131038,
+        "publishedAtText": "2026.11.20"
+      },
+      {
+        "videoId": "2nAH7_IOXH0",
+        "title": "대회 첫날부터 나온 찐텐 극대노 | SLL 본선 | SLL EP.9",
+        "channelTitle": "클리드",
+        "publishedAt": "2026-12-15T22:59:51Z",
+        "thumbnail": "https://i.ytimg.com/vi/2nAH7_IOXH0/mqdefault.jpg",
+        "viewCount": 358870,
+        "gain": 129932,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "6ruo4VVRjvo",
+        "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE",
+        "channelTitle": "ILLIT",
+        "publishedAt": "2026-10-22T09:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/6ruo4VVRjvo/mqdefault.jpg",
+        "viewCount": 14360126,
+        "gain": 124268,
+        "publishedAtText": "2026.10.22"
+      },
+      {
+        "videoId": "M9G4guYg-i8",
+        "title": "TXT (투모로우바이투게더) 'Angel Bite' Official MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-11-16T08:58:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/M9G4guYg-i8/mqdefault.jpg",
+        "viewCount": 35463429,
+        "gain": 113930,
+        "publishedAtText": "2026.11.16"
+      },
+      {
+        "videoId": "dND8ysuZqlA",
+        "title": "JISOO - ‘ADDICTED’ DANCE PERFORMANCE VIDEO",
+        "channelTitle": "JISOO",
+        "publishedAt": "2026-11-05T12:00:20Z",
+        "thumbnail": "https://i.ytimg.com/vi/dND8ysuZqlA/mqdefault.jpg",
+        "viewCount": 15944481,
+        "gain": 112333,
+        "publishedAtText": "2026.11.05"
+      },
+      {
+        "videoId": "Pksr9T8m_aA",
+        "title": "JISOO - ADDICTED (Official MV)",
+        "channelTitle": "JISOO",
+        "publishedAt": "2026-10-29T23:00:09Z",
+        "thumbnail": "https://i.ytimg.com/vi/Pksr9T8m_aA/mqdefault.jpg",
+        "viewCount": 41606562,
+        "gain": 101230,
+        "publishedAtText": "2026.10.30"
+      },
+      {
+        "videoId": "nxdxwZztGj0",
+        "title": "I’m gonna TOESA (Narr. KIAN84)",
+        "channelTitle": "SOYEON - Topic",
+        "publishedAt": "2026-09-07T09:04:51Z",
+        "thumbnail": "https://i.ytimg.com/vi/nxdxwZztGj0/mqdefault.jpg",
+        "viewCount": 33179189,
+        "gain": 95816,
+        "publishedAtText": "2026.09.07"
+      },
+      {
+        "videoId": "bCDiytEKOPs",
+        "title": "Harugatomori - When Spring Glows",
+        "channelTitle": "Kenshi Yonezu - Topic",
+        "publishedAt": "2026-12-13T10:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/bCDiytEKOPs/mqdefault.jpg",
+        "viewCount": 577384,
+        "gain": 86965,
+        "publishedAtText": "2026.12.13"
+      },
+      {
+        "videoId": "rIYlA2j5WBI",
+        "title": "Unprepared Breakup",
+        "channelTitle": "John Park - Topic",
+        "publishedAt": "2026-12-12T09:02:32Z",
+        "thumbnail": "https://i.ytimg.com/vi/rIYlA2j5WBI/mqdefault.jpg",
+        "viewCount": 490948,
+        "gain": 82073,
+        "publishedAtText": "2026.12.12"
+      },
+      {
+        "videoId": "Xd3euvJgCPU",
+        "title": "천천히 강렬하게 | 파트 2 예고편 | 넷플릭스",
+        "channelTitle": "Netflix Korea 넷플릭스 코리아",
+        "publishedAt": "2026-12-14T00:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/Xd3euvJgCPU/mqdefault.jpg",
+        "viewCount": 790562,
+        "gain": 79560,
+        "publishedAtText": "2026.12.14"
       },
       {
         "videoId": "Oae1ZnQ15gQ",
@@ -919,39 +409,409 @@
         "channelTitle": "MarvelKorea",
         "publishedAt": "2026-11-23T14:19:20Z",
         "thumbnail": "https://i.ytimg.com/vi/Oae1ZnQ15gQ/mqdefault.jpg",
-        "viewCount": 8670251,
-        "gain": 0,
+        "viewCount": 8747364,
+        "gain": 77113,
         "publishedAtText": "2026.11.23"
       },
       {
-        "videoId": "jLCo8597v_g",
-        "title": "CLICK",
-        "channelTitle": "JISOO - Topic",
-        "publishedAt": "2026-09-04T04:03:29Z",
-        "thumbnail": "https://i.ytimg.com/vi/jLCo8597v_g/mqdefault.jpg",
-        "viewCount": 8660412,
-        "gain": 0,
+        "videoId": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "channelTitle": "Rockstar Games",
+        "publishedAt": "2026-10-15T13:00:26Z",
+        "thumbnail": "https://i.ytimg.com/vi/rz1B4B2yBZY/mqdefault.jpg",
+        "viewCount": 90937349,
+        "gain": 75346,
+        "publishedAtText": "2026.10.15"
+      },
+      {
+        "videoId": "Cu6JU-kNmOU",
+        "title": "LNGSHOT - 'Masterpiece' Official Music Video",
+        "channelTitle": "MORE VISION",
+        "publishedAt": "2026-10-21T09:00:05Z",
+        "thumbnail": "https://i.ytimg.com/vi/Cu6JU-kNmOU/mqdefault.jpg",
+        "viewCount": 18394336,
+        "gain": 73751,
+        "publishedAtText": "2026.10.21"
+      },
+      {
+        "videoId": "hMapmHG0nIs",
+        "title": "skibidi toilet 83 (part 2)",
+        "channelTitle": "skibidi",
+        "publishedAt": "2026-11-20T14:30:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/hMapmHG0nIs/mqdefault.jpg",
+        "viewCount": 15908573,
+        "gain": 70866,
+        "publishedAtText": "2026.11.20"
+      },
+      {
+        "videoId": "eJXL4-4m5nY",
+        "title": "BTS (방탄소년단) ‘Merry Go Round’ Official MV",
+        "channelTitle": "BANGTANTV",
+        "publishedAt": "2026-09-25T15:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/eJXL4-4m5nY/mqdefault.jpg",
+        "viewCount": 16699477,
+        "gain": 70666,
+        "publishedAtText": "2026.09.26"
+      },
+      {
+        "videoId": "SGovymtCzvA",
+        "title": "ATEEZ(에이티즈) - 'UP' Official MV",
+        "channelTitle": "KQ ENTERTAINMENT",
+        "publishedAt": "2026-11-13T05:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/SGovymtCzvA/mqdefault.jpg",
+        "viewCount": 38041076,
+        "gain": 66576,
+        "publishedAtText": "2026.11.13"
+      },
+      {
+        "videoId": "CN_1OLGknbs",
+        "title": "코치 막던 꼬마가 혼자 미끄러진 이유 #축구 #정면돌파 #스포츠",
+        "channelTitle": "정면돌파 FC",
+        "publishedAt": "2026-12-16T09:00:12Z",
+        "thumbnail": "https://i.ytimg.com/vi/CN_1OLGknbs/mqdefault.jpg",
+        "viewCount": 66247,
+        "gain": 65668,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "gbVcWqsTJBI",
+        "title": "국회 앞에 나타난 ‘전용기’…충격 민심 현장 #대한민국 #한국 #정치 #이슈 #정치이슈 #뉴스 #속보 #논란 #대통령 #윤석열 #국회 #국회의원 #국민의힘 #민심 #민주당 #이재명",
+        "channelTitle": "브리핑코리아",
+        "publishedAt": "2026-12-16T08:35:53Z",
+        "thumbnail": "https://i.ytimg.com/vi/gbVcWqsTJBI/mqdefault.jpg",
+        "viewCount": 66546,
+        "gain": 63782,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "phB1NVPPwEk",
+        "title": "경기 1초 전 지시가 만든 승부ㄷㄷ #스포츠 #코치",
+        "channelTitle": "또봐숏",
+        "publishedAt": "2026-12-16T07:04:28Z",
+        "thumbnail": "https://i.ytimg.com/vi/phB1NVPPwEk/mqdefault.jpg",
+        "viewCount": 68098,
+        "gain": 62075,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "7mDDM0eBWR0",
+        "title": "소연 (SOYEON) '퇴사할게여 (Narr. 기안84)' Official Music Video",
+        "channelTitle": "i-dle (아이들)",
+        "publishedAt": "2026-09-07T09:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/7mDDM0eBWR0/mqdefault.jpg",
+        "viewCount": 32983586,
+        "gain": 60321,
+        "publishedAtText": "2026.09.07"
+      },
+      {
+        "videoId": "d2mNPOkwwdU",
+        "title": "다른 곳에서 이것 좀 올리지 마세요 : 비행타입 하트골드【포켓몬 모든타입 깨기】#5",
+        "channelTitle": "근가놈",
+        "publishedAt": "2026-12-15T09:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/d2mNPOkwwdU/mqdefault.jpg",
+        "viewCount": 484924,
+        "gain": 59519,
+        "publishedAtText": "2026.12.15"
+      },
+      {
+        "videoId": "fmanzOmbzI4",
+        "title": "Most Viewed YouTube Shorts! *VIRAL*",
+        "channelTitle": "Stay Wild Reacts",
+        "publishedAt": "2026-08-28T14:00:30Z",
+        "thumbnail": "https://i.ytimg.com/vi/fmanzOmbzI4/mqdefault.jpg",
+        "viewCount": 11112627,
+        "gain": 58334,
+        "publishedAtText": "2026.08.28"
+      },
+      {
+        "videoId": "W-D8GSXg1W8",
+        "title": "ENHYPEN (엔하이픈) 'Bloody Paradise' Official Performance MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-08-31T13:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/W-D8GSXg1W8/mqdefault.jpg",
+        "viewCount": 12331622,
+        "gain": 58070,
+        "publishedAtText": "2026.08.31"
+      },
+      {
+        "videoId": "anBatbro5OU",
+        "title": "요즘 MLB 투수들이 던지는 미친 포심패스트볼의 비밀",
+        "channelTitle": "스포츠한입",
+        "publishedAt": "2026-12-16T02:31:56Z",
+        "thumbnail": "https://i.ytimg.com/vi/anBatbro5OU/mqdefault.jpg",
+        "viewCount": 135662,
+        "gain": 57965,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "17D7oIeDROM",
+        "title": "일본 공연장서 떼창터지게 한 한국 음악방송",
+        "channelTitle": "놀란한국",
+        "publishedAt": "2026-12-16T09:00:24Z",
+        "thumbnail": "https://i.ytimg.com/vi/17D7oIeDROM/mqdefault.jpg",
+        "viewCount": 56186,
+        "gain": 55574,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "dE_Ro8Sac2M",
+        "title": "ENHYPEN (엔하이픈) 'I Want You' Official MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-11-13T14:57:11Z",
+        "thumbnail": "https://i.ytimg.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
+        "viewCount": 26279026,
+        "gain": 54601,
+        "publishedAtText": "2026.11.13"
+      },
+      {
+        "videoId": "IHIt9S2DWcQ",
+        "title": "Dear my crazy soulmate",
+        "channelTitle": "IU - Topic",
+        "publishedAt": "2026-09-10T09:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/IHIt9S2DWcQ/mqdefault.jpg",
+        "viewCount": 19121597,
+        "gain": 51980,
+        "publishedAtText": "2026.09.10"
+      },
+      {
+        "videoId": "pey3E47eSc8",
+        "title": "RESCENE (리센느) 'With' Official MV",
+        "channelTitle": "RESCENE",
+        "publishedAt": "2026-11-03T09:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/pey3E47eSc8/mqdefault.jpg",
+        "viewCount": 34529311,
+        "gain": 51271,
+        "publishedAtText": "2026.11.03"
+      },
+      {
+        "videoId": "50lYGY3F8_s",
+        "title": "꿈꾸던 어른이 되었나요 (김광석)",
+        "channelTitle": "커버 - Topic",
+        "publishedAt": "2026-12-12T01:09:55Z",
+        "thumbnail": "https://i.ytimg.com/vi/50lYGY3F8_s/mqdefault.jpg",
+        "viewCount": 160721,
+        "gain": 49843,
+        "publishedAtText": "2026.12.12"
+      },
+      {
+        "videoId": "pe-rk1ekb4w",
+        "title": "CHAERYEONG “Lovesick” M/V",
+        "channelTitle": "JYP Entertainment",
+        "publishedAt": "2026-11-09T08:58:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/pe-rk1ekb4w/mqdefault.jpg",
+        "viewCount": 12859118,
+        "gain": 46643,
+        "publishedAtText": "2026.11.09"
+      },
+      {
+        "videoId": "W-3JsyhTZaw",
+        "title": "감다뒤즈에 위험한 녀석이 들어왔습니다",
+        "channelTitle": "김재원의 즐거운 세상",
+        "publishedAt": "2026-12-15T07:00:22Z",
+        "thumbnail": "https://i.ytimg.com/vi/W-3JsyhTZaw/mqdefault.jpg",
+        "viewCount": 387670,
+        "gain": 44122,
+        "publishedAtText": "2026.12.15"
+      },
+      {
+        "videoId": "uwfa-gyubSg",
+        "title": "KATSEYE - Hootie Frutti (Live from Saturday Night Live)",
+        "channelTitle": "KATSEYEVEVO",
+        "publishedAt": "2026-09-27T06:57:47Z",
+        "thumbnail": "https://i.ytimg.com/vi/uwfa-gyubSg/mqdefault.jpg",
+        "viewCount": 14142946,
+        "gain": 42812,
+        "publishedAtText": "2026.09.27"
+      },
+      {
+        "videoId": "EjcP7B2FyXU",
+        "title": "hayawn day (Prod. hayawn)",
+        "channelTitle": "E.ul - Topic",
+        "publishedAt": "2026-12-13T03:02:38Z",
+        "thumbnail": "https://i.ytimg.com/vi/EjcP7B2FyXU/mqdefault.jpg",
+        "viewCount": 146891,
+        "gain": 42552,
+        "publishedAtText": "2026.12.13"
+      },
+      {
+        "videoId": "HXkttjLHCMw",
+        "title": "이현중을 다른 NBA 팀이 데려가도 될까? #농구 #이현중 #스포츠",
+        "channelTitle": "작전타임",
+        "publishedAt": "2026-12-16T09:00:29Z",
+        "thumbnail": "https://i.ytimg.com/vi/HXkttjLHCMw/mqdefault.jpg",
+        "viewCount": 43203,
+        "gain": 41696,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "6aXfyTDQIno",
+        "title": "IU ‘stranger’ Trailer",
+        "channelTitle": "이지금 [IU Official]",
+        "publishedAt": "2026-12-13T15:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/6aXfyTDQIno/mqdefault.jpg",
+        "viewCount": 895017,
+        "gain": 41282,
+        "publishedAtText": "2026.12.14"
+      },
+      {
+        "videoId": "0JQ9k6kcKVs",
+        "title": "NAYEON “BABY ANGEL” M/V",
+        "channelTitle": "JYP Entertainment",
+        "publishedAt": "2026-11-20T05:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/0JQ9k6kcKVs/mqdefault.jpg",
+        "viewCount": 26398736,
+        "gain": 40509,
+        "publishedAtText": "2026.11.20"
+      },
+      {
+        "videoId": "3dkX76GGrdk",
+        "title": "잔소리하면서 다 챙겨주는 이동욱 #예능",
+        "channelTitle": "예능요약소",
+        "publishedAt": "2026-12-16T08:00:10Z",
+        "thumbnail": "https://i.ytimg.com/vi/3dkX76GGrdk/mqdefault.jpg",
+        "viewCount": 43843,
+        "gain": 39830,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "3gkSzjp-aoY",
+        "title": "Mili - Rendezvous [Limbus Company]",
+        "channelTitle": "Mili",
+        "publishedAt": "2026-10-04T11:00:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/3gkSzjp-aoY/mqdefault.jpg",
+        "viewCount": 9404928,
+        "gain": 38244,
+        "publishedAtText": "2026.10.04"
+      },
+      {
+        "videoId": "roHWN9fL2SM",
+        "title": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V",
+        "channelTitle": "JYP Entertainment",
+        "publishedAt": "2026-10-19T09:00:04Z",
+        "thumbnail": "https://i.ytimg.com/vi/roHWN9fL2SM/mqdefault.jpg",
+        "viewCount": 28540004,
+        "gain": 37955,
+        "publishedAtText": "2026.10.19"
+      },
+      {
+        "videoId": "8bYeqF9EqN8",
+        "title": "After A Long Time",
+        "channelTitle": "Jung Seung Hwan - Topic",
+        "publishedAt": "2026-12-12T09:05:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/8bYeqF9EqN8/mqdefault.jpg",
+        "viewCount": 197643,
+        "gain": 35508,
+        "publishedAtText": "2026.12.12"
+      },
+      {
+        "videoId": "v_71o1VU28o",
+        "title": "Crush (크러쉬) - 삐그덕 Live with 조이 (JOY)",
+        "channelTitle": "Crush",
+        "publishedAt": "2026-11-11T12:26:46Z",
+        "thumbnail": "https://i.ytimg.com/vi/v_71o1VU28o/mqdefault.jpg",
+        "viewCount": 8857089,
+        "gain": 34662,
+        "publishedAtText": "2026.11.11"
+      },
+      {
+        "videoId": "Y1Lah0BM0KQ",
+        "title": "LE SSERAFIM (르세라핌) 'Made My Night' OFFICIAL MV with OVERWATCH",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-09-10T14:58:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/Y1Lah0BM0KQ/mqdefault.jpg",
+        "viewCount": 20024259,
+        "gain": 34328,
+        "publishedAtText": "2026.09.10"
+      },
+      {
+        "videoId": "sf02ugzPFE4",
+        "title": "JISOO - CLICK (Official MV)",
+        "channelTitle": "JISOO",
+        "publishedAt": "2026-09-04T04:00:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/sf02ugzPFE4/mqdefault.jpg",
+        "viewCount": 59611806,
+        "gain": 33863,
         "publishedAtText": "2026.09.04"
       },
       {
-        "videoId": "fm5q4k1uYrM",
-        "title": "Two bestie in class| #youtubeshorts #funny #comedy #bestie #shorts #fdccompany",
-        "channelTitle": "Fdc company",
-        "publishedAt": "2026-10-12T05:46:58Z",
-        "thumbnail": "https://i.ytimg.com/vi/fm5q4k1uYrM/mqdefault.jpg",
-        "viewCount": 8551265,
-        "gain": 0,
-        "publishedAtText": "2026.10.12"
+        "videoId": "feFu8JlE9kc",
+        "title": "Through the Seasons",
+        "channelTitle": "Im Ga Young - Topic",
+        "publishedAt": "2026-12-12T03:04:59Z",
+        "thumbnail": "https://i.ytimg.com/vi/feFu8JlE9kc/mqdefault.jpg",
+        "viewCount": 1021475,
+        "gain": 32415,
+        "publishedAtText": "2026.12.12"
       },
       {
-        "videoId": "PfSHrPMW4UU",
-        "title": "Brawl Talk: Ranked Refresh, 3 New Brawlers and Traditional Brawlidays!",
-        "channelTitle": "Brawl Stars",
-        "publishedAt": "2026-10-31T16:00:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/PfSHrPMW4UU/mqdefault.jpg",
-        "viewCount": 8514489,
-        "gain": 0,
-        "publishedAtText": "2026.11.01"
+        "videoId": "EIc13cn7tWo",
+        "title": "Nostalgia",
+        "channelTitle": "BIG Naughty - Topic",
+        "publishedAt": "2026-08-31T09:02:12Z",
+        "thumbnail": "https://i.ytimg.com/vi/EIc13cn7tWo/mqdefault.jpg",
+        "viewCount": 11848601,
+        "gain": 31867,
+        "publishedAtText": "2026.08.31"
+      },
+      {
+        "videoId": "qxxOgqxosds",
+        "title": "Skibidi",
+        "channelTitle": "Girls' Generation-HRS - Topic",
+        "publishedAt": "2026-08-31T09:03:28Z",
+        "thumbnail": "https://i.ytimg.com/vi/qxxOgqxosds/mqdefault.jpg",
+        "viewCount": 13834746,
+        "gain": 31313,
+        "publishedAtText": "2026.08.31"
+      },
+      {
+        "videoId": "D4dlhq1gjMg",
+        "title": "집에선 꼼짝 못 하는 상남자들 TOP7 #예능 #추성훈 #정찬성",
+        "channelTitle": "지금화제영상",
+        "publishedAt": "2026-12-16T09:15:17Z",
+        "thumbnail": "https://i.ytimg.com/vi/D4dlhq1gjMg/mqdefault.jpg",
+        "viewCount": 30886,
+        "gain": 30722,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "eOj92mF0-Eo",
+        "title": "TXT (투모로우바이투게더) 'Angel Bite' Performance Film",
+        "channelTitle": "TOMORROW X TOGETHER OFFICIAL",
+        "publishedAt": "2026-11-19T12:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/eOj92mF0-Eo/mqdefault.jpg",
+        "viewCount": 15762813,
+        "gain": 30587,
+        "publishedAtText": "2026.11.19"
+      },
+      {
+        "videoId": "Lufa9QAFFeY",
+        "title": "ROSÉ - new trick (OFFICIAL MUSIC VIDEO)",
+        "channelTitle": "ROSÉ",
+        "publishedAt": "2026-09-17T23:00:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/Lufa9QAFFeY/mqdefault.jpg",
+        "viewCount": 58419602,
+        "gain": 30416,
+        "publishedAtText": "2026.09.18"
+      },
+      {
+        "videoId": "x8jAY2CoOBg",
+        "title": "If The Sun Burns Out Tonight ft. Grabbitz, Oli Sykes, Courtney LaPlante // VALORANT Champions 2026",
+        "channelTitle": "VALORANT",
+        "publishedAt": "2026-09-16T12:35:26Z",
+        "thumbnail": "https://i.ytimg.com/vi/x8jAY2CoOBg/mqdefault.jpg",
+        "viewCount": 16490946,
+        "gain": 28291,
+        "publishedAtText": "2026.09.16"
+      },
+      {
+        "videoId": "mlFxxNsExJc",
+        "title": "Know My Name ft. True Damage (Official Music Video) | League of Legends Worlds 2026 Anthem",
+        "channelTitle": "League of Legends",
+        "publishedAt": "2026-10-09T00:55:10Z",
+        "thumbnail": "https://i.ytimg.com/vi/mlFxxNsExJc/mqdefault.jpg",
+        "viewCount": 48840937,
+        "gain": 28220,
+        "publishedAtText": "2026.10.09"
       },
       {
         "videoId": "2rhLKnWCo6Y",
@@ -959,49 +819,189 @@
         "channelTitle": "Eve",
         "publishedAt": "2026-10-02T10:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/2rhLKnWCo6Y/mqdefault.jpg",
-        "viewCount": 8455877,
-        "gain": 0,
+        "viewCount": 8484079,
+        "gain": 28202,
         "publishedAtText": "2026.10.02"
       },
       {
-        "videoId": "s4UW__ysPEM",
-        "title": "Fujii Kaze - You (Official Music Video)",
-        "channelTitle": "Fujii Kaze",
-        "publishedAt": "2026-09-17T11:00:32Z",
-        "thumbnail": "https://i.ytimg.com/vi/s4UW__ysPEM/mqdefault.jpg",
-        "viewCount": 8445296,
-        "gain": 0,
-        "publishedAtText": "2026.09.17"
+        "videoId": "n8zjRiG8_U4",
+        "title": "Bokuga Shinouto Omottanowa",
+        "channelTitle": "LEECHANGSUB - Topic",
+        "publishedAt": "2026-12-15T09:04:33Z",
+        "thumbnail": "https://i.ytimg.com/vi/n8zjRiG8_U4/mqdefault.jpg",
+        "viewCount": 72099,
+        "gain": 26162,
+        "publishedAtText": "2026.12.15"
       },
       {
-        "videoId": "svHUxtHIljw",
-        "title": "Guitarist",
-        "channelTitle": "D.O. - Topic",
-        "publishedAt": "2026-09-08T09:02:15Z",
-        "thumbnail": "https://i.ytimg.com/vi/svHUxtHIljw/mqdefault.jpg",
-        "viewCount": 8387767,
-        "gain": 0,
-        "publishedAtText": "2026.09.08"
+        "videoId": "wG7pnZttup8",
+        "title": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
+        "channelTitle": "SMTOWN",
+        "publishedAt": "2026-11-09T09:00:20Z",
+        "thumbnail": "https://i.ytimg.com/vi/wG7pnZttup8/mqdefault.jpg",
+        "viewCount": 28908527,
+        "gain": 24338,
+        "publishedAtText": "2026.11.09"
       },
       {
-        "videoId": "YTeFLKMnwjg",
-        "title": "[Special Clip] 윈터 (WINTER) - 여름의 속도 (Speed of Summer) | 딩고뮤직 | dingo Music",
-        "channelTitle": "딩고 뮤직 / dingo music",
-        "publishedAt": "2026-08-27T09:00:28Z",
-        "thumbnail": "https://i.ytimg.com/vi/YTeFLKMnwjg/mqdefault.jpg",
-        "viewCount": 8096264,
-        "gain": 0,
-        "publishedAtText": "2026.08.27"
+        "videoId": "fjlgz-JdthU",
+        "title": "बहन के ससुराल में भाई 😜🤪 Comedy Shorts #viral #shorts #trending #comedy #youtubeshorts",
+        "channelTitle": "Keshav Shashi Vlogs",
+        "publishedAt": "2026-10-01T09:46:21Z",
+        "thumbnail": "https://i.ytimg.com/vi/fjlgz-JdthU/mqdefault.jpg",
+        "viewCount": 24179877,
+        "gain": 24114,
+        "publishedAtText": "2026.10.01"
       },
       {
-        "videoId": "nKIHsEACPbg",
-        "title": "C컵 긁는 E컵 #스케치코미디 #유머 #숏드라마 #예능#재미",
-        "channelTitle": "와글와글",
-        "publishedAt": "2026-11-10T08:33:20Z",
-        "thumbnail": "https://i.ytimg.com/vi/nKIHsEACPbg/mqdefault.jpg",
-        "viewCount": 7922434,
-        "gain": 0,
-        "publishedAtText": "2026.11.10"
+        "videoId": "NjBqFGzxWYs",
+        "title": "One and a Half (feat. Joo Woojae)",
+        "channelTitle": "YENA - Topic",
+        "publishedAt": "2026-12-12T09:04:36Z",
+        "thumbnail": "https://i.ytimg.com/vi/NjBqFGzxWYs/mqdefault.jpg",
+        "viewCount": 48809,
+        "gain": 23906,
+        "publishedAtText": "2026.12.12"
+      },
+      {
+        "videoId": "u_hpZueWI9g",
+        "title": "TREASURE - ‘SHOCK’ M/V",
+        "channelTitle": "TREASURE (트레저)",
+        "publishedAt": "2026-11-02T09:10:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/u_hpZueWI9g/mqdefault.jpg",
+        "viewCount": 113792953,
+        "gain": 23699,
+        "publishedAtText": "2026.11.02"
+      },
+      {
+        "videoId": "iNMvUYjaieA",
+        "title": "EVAN (에반) 'Death of Me' Official MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-09-07T08:59:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/iNMvUYjaieA/mqdefault.jpg",
+        "viewCount": 16262314,
+        "gain": 22246,
+        "publishedAtText": "2026.09.07"
+      },
+      {
+        "videoId": "tVMc1KoI31k",
+        "title": "Snowball",
+        "channelTitle": "N.Flying - Topic",
+        "publishedAt": "2026-12-14T09:00:24Z",
+        "thumbnail": "https://i.ytimg.com/vi/tVMc1KoI31k/mqdefault.jpg",
+        "viewCount": 123838,
+        "gain": 21941,
+        "publishedAtText": "2026.12.14"
+      },
+      {
+        "videoId": "javQvZ0ADx0",
+        "title": "skibidi toilet 82",
+        "channelTitle": "skibidi",
+        "publishedAt": "2026-10-09T14:00:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/javQvZ0ADx0/mqdefault.jpg",
+        "viewCount": 13372006,
+        "gain": 21311,
+        "publishedAtText": "2026.10.09"
+      },
+      {
+        "videoId": "T5zDIlnqaB8",
+        "title": "Snowman",
+        "channelTitle": "Jeong Dong Won - Topic",
+        "publishedAt": "2026-12-15T09:01:22Z",
+        "thumbnail": "https://i.ytimg.com/vi/T5zDIlnqaB8/mqdefault.jpg",
+        "viewCount": 56332,
+        "gain": 21163,
+        "publishedAtText": "2026.12.15"
+      },
+      {
+        "videoId": "IrwfIXpBX7c",
+        "title": "편집으로 살리면 된다 멍멍멍멍!! | 예능의 기원 EP.5",
+        "channelTitle": "710house",
+        "publishedAt": "2026-12-09T09:00:17Z",
+        "thumbnail": "https://i.ytimg.com/vi/IrwfIXpBX7c/mqdefault.jpg",
+        "viewCount": 926443,
+        "gain": 21041,
+        "publishedAtText": "2026.12.09"
+      },
+      {
+        "videoId": "SJVmeJaS44s",
+        "title": "Harry Potter and the Philosopher's Stone | Official Teaser Trailer | HBO Max",
+        "channelTitle": "Harry Potter",
+        "publishedAt": "2026-09-02T15:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/SJVmeJaS44s/mqdefault.jpg",
+        "viewCount": 14077443,
+        "gain": 20950,
+        "publishedAtText": "2026.09.03"
+      },
+      {
+        "videoId": "bv7OwawNZyw",
+        "title": "이걸 바로 받아친다고? ㄷㄷ #장동민 #웃긴짤 #예능 #웃긴영상 #장동민",
+        "channelTitle": "오잼낼잼",
+        "publishedAt": "2026-12-16T08:24:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/bv7OwawNZyw/mqdefault.jpg",
+        "viewCount": 22898,
+        "gain": 20922,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "a3iBUoN7l9o",
+        "title": "장동민도 존경해 버린 방송 까버리는 유세윤 #장동민 #예능",
+        "channelTitle": "순삭한입만",
+        "publishedAt": "2026-12-16T08:00:27Z",
+        "thumbnail": "https://i.ytimg.com/vi/a3iBUoN7l9o/mqdefault.jpg",
+        "viewCount": 26184,
+        "gain": 20066,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "mQIq56CJgbk",
+        "title": "결혼 후에도 플러팅 폭발하는 부부들ㅋ #예능 #레전드예능",
+        "channelTitle": "장면을참견",
+        "publishedAt": "2026-12-16T09:00:29Z",
+        "thumbnail": "https://i.ytimg.com/vi/mQIq56CJgbk/mqdefault.jpg",
+        "viewCount": 20227,
+        "gain": 19896,
+        "publishedAtText": "2026.12.16"
+      },
+      {
+        "videoId": "7pJ9KTuWvpE",
+        "title": "[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개",
+        "channelTitle": "ABOentertainment",
+        "publishedAt": "2026-12-13T23:00:18Z",
+        "thumbnail": "https://i.ytimg.com/vi/7pJ9KTuWvpE/mqdefault.jpg",
+        "viewCount": 588963,
+        "gain": 19849,
+        "publishedAtText": "2026.12.14"
+      },
+      {
+        "videoId": "lQ-w9M447w0",
+        "title": "ALLDAY PROJECT - ‘CRASH’ M/V",
+        "channelTitle": "THEBLACKLABEL",
+        "publishedAt": "2026-09-28T09:00:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/lQ-w9M447w0/mqdefault.jpg",
+        "viewCount": 18099050,
+        "gain": 19401,
+        "publishedAtText": "2026.09.28"
+      },
+      {
+        "videoId": "fF9NtPVWUJY",
+        "title": "Slayz",
+        "channelTitle": "RYUHAIF - Topic",
+        "publishedAt": "2026-12-15T03:02:14Z",
+        "thumbnail": "https://i.ytimg.com/vi/fF9NtPVWUJY/mqdefault.jpg",
+        "viewCount": 62800,
+        "gain": 19305,
+        "publishedAtText": "2026.12.15"
+      },
+      {
+        "videoId": "c6BG6Hjn8v4",
+        "title": "야구 꿈나무들 앞에서 안 봐주고 전력투구 #야구 #투수 #스포츠",
+        "channelTitle": "집쭝",
+        "publishedAt": "2026-12-16T07:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/c6BG6Hjn8v4/mqdefault.jpg",
+        "viewCount": 28520,
+        "gain": 18978,
+        "publishedAtText": "2026.12.16"
       }
     ],
     "weekly": [
@@ -1011,8 +1011,8 @@
         "channelTitle": "Marvel Entertainment",
         "publishedAt": "2026-12-08T02:57:18Z",
         "thumbnail": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
-        "viewCount": 15987908,
-        "gain": 9501838,
+        "viewCount": 17079890,
+        "gain": 8700080,
         "publishedAtText": "2026.12.08"
       },
       {
@@ -1021,8 +1021,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-10-26T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/V2V9-9VhYJo/mqdefault.jpg",
-        "viewCount": 69087805,
-        "gain": 8469936,
+        "viewCount": 69888495,
+        "gain": 7997120,
         "publishedAtText": "2026.10.26"
       },
       {
@@ -1031,8 +1031,8 @@
         "channelTitle": "LISAOfficialVEVO",
         "publishedAt": "2026-09-04T00:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/FyS5dAywkEo/mqdefault.jpg",
-        "viewCount": 271413065,
-        "gain": 7938918,
+        "viewCount": 272383998,
+        "gain": 7559375,
         "publishedAtText": "2026.09.04"
       },
       {
@@ -1041,8 +1041,8 @@
         "channelTitle": "CODE KUNST - Topic",
         "publishedAt": "2026-12-03T09:02:33Z",
         "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
-        "viewCount": 15853797,
-        "gain": 6757810,
+        "viewCount": 16487077,
+        "gain": 6150933,
         "publishedAtText": "2026.12.03"
       },
       {
@@ -1051,8 +1051,8 @@
         "channelTitle": "ILLIT - Topic",
         "publishedAt": "2026-10-26T09:00:33Z",
         "thumbnail": "https://i.ytimg.com/vi/qsqvJpOgrWw/mqdefault.jpg",
-        "viewCount": 37911295,
-        "gain": 5140130,
+        "viewCount": 38350048,
+        "gain": 4743622,
         "publishedAtText": "2026.10.26"
       },
       {
@@ -1061,8 +1061,8 @@
         "channelTitle": "The Weeknd",
         "publishedAt": "2026-11-12T16:00:33Z",
         "thumbnail": "https://i.ytimg.com/vi/hX9S94XsySk/mqdefault.jpg",
-        "viewCount": 43968191,
-        "gain": 5129216,
+        "viewCount": 44410280,
+        "gain": 4733116,
         "publishedAtText": "2026.11.13"
       },
       {
@@ -1071,8 +1071,8 @@
         "channelTitle": "MEOMURU - Topic",
         "publishedAt": "2026-09-11T01:57:15Z",
         "thumbnail": "https://i.ytimg.com/vi/JJx_WQXOeK0/mqdefault.jpg",
-        "viewCount": 43863675,
-        "gain": 4035616,
+        "viewCount": 44200135,
+        "gain": 3737117,
         "publishedAtText": "2026.09.11"
       },
       {
@@ -1081,8 +1081,8 @@
         "channelTitle": "A2O - Topic",
         "publishedAt": "2026-10-13T09:03:52Z",
         "thumbnail": "https://i.ytimg.com/vi/rlYOsUfpi3M/mqdefault.jpg",
-        "viewCount": 59137582,
-        "gain": 3665198,
+        "viewCount": 59444340,
+        "gain": 3365132,
         "publishedAtText": "2026.10.13"
       },
       {
@@ -1091,8 +1091,8 @@
         "channelTitle": "Sejal Gaba",
         "publishedAt": "2026-11-01T09:51:58Z",
         "thumbnail": "https://i.ytimg.com/vi/l2hgLYbBNhE/mqdefault.jpg",
-        "viewCount": 137573571,
-        "gain": 3452059,
+        "viewCount": 137749097,
+        "gain": 3119362,
         "publishedAtText": "2026.11.01"
       },
       {
@@ -1101,8 +1101,8 @@
         "channelTitle": "League of Legends",
         "publishedAt": "2026-10-19T01:55:09Z",
         "thumbnail": "https://i.ytimg.com/vi/Mmw-PpWhKFg/mqdefault.jpg",
-        "viewCount": 72514277,
-        "gain": 3317496,
+        "viewCount": 72828493,
+        "gain": 3083963,
         "publishedAtText": "2026.10.19"
       },
       {
@@ -1111,19 +1111,19 @@
         "channelTitle": "KQ ENTERTAINMENT",
         "publishedAt": "2026-10-23T04:00:02Z",
         "thumbnail": "https://i.ytimg.com/vi/iqQWCYMlMw0/mqdefault.jpg",
-        "viewCount": 46593207,
-        "gain": 2883164,
+        "viewCount": 46872411,
+        "gain": 2718270,
         "publishedAtText": "2026.10.23"
       },
       {
-        "videoId": "A_H1EH6p4A0",
-        "title": "CL - ‘ICONIC’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-11-20T08:59:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/A_H1EH6p4A0/mqdefault.jpg",
-        "viewCount": 21356109,
-        "gain": 2746652,
-        "publishedAtText": "2026.11.20"
+        "videoId": "J77i-E_0JWg",
+        "title": "LISA - SaWaDiKa (Dance Performance Video)",
+        "channelTitle": "LISAOfficialVEVO",
+        "publishedAt": "2026-09-11T19:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/J77i-E_0JWg/mqdefault.jpg",
+        "viewCount": 35207468,
+        "gain": 2645759,
+        "publishedAtText": "2026.09.12"
       },
       {
         "videoId": "-5ZXrO_lYSA",
@@ -1131,8 +1131,8 @@
         "channelTitle": "LISAOfficialVEVO",
         "publishedAt": "2026-10-23T04:00:07Z",
         "thumbnail": "https://i.ytimg.com/vi/-5ZXrO_lYSA/mqdefault.jpg",
-        "viewCount": 95024489,
-        "gain": 2733585,
+        "viewCount": 95344673,
+        "gain": 2589362,
         "publishedAtText": "2026.10.23"
       },
       {
@@ -1141,19 +1141,19 @@
         "channelTitle": "skibidi",
         "publishedAt": "2026-12-04T15:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/e07HktRsbKk/mqdefault.jpg",
-        "viewCount": 11453617,
-        "gain": 2644454,
+        "viewCount": 11648553,
+        "gain": 2320894,
         "publishedAtText": "2026.12.05"
       },
       {
-        "videoId": "J77i-E_0JWg",
-        "title": "LISA - SaWaDiKa (Dance Performance Video)",
-        "channelTitle": "LISAOfficialVEVO",
-        "publishedAt": "2026-09-11T19:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/J77i-E_0JWg/mqdefault.jpg",
-        "viewCount": 34772304,
-        "gain": 2538570,
-        "publishedAtText": "2026.09.12"
+        "videoId": "A_H1EH6p4A0",
+        "title": "CL - ‘ICONIC’ M/V",
+        "channelTitle": "THEBLACKLABEL",
+        "publishedAt": "2026-11-20T08:59:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/A_H1EH6p4A0/mqdefault.jpg",
+        "viewCount": 21374113,
+        "gain": 2263069,
+        "publishedAtText": "2026.11.20"
       },
       {
         "videoId": "oC6brLXQe4I",
@@ -1161,29 +1161,9 @@
         "channelTitle": "BABYMONSTER",
         "publishedAt": "2026-10-23T04:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/oC6brLXQe4I/mqdefault.jpg",
-        "viewCount": 129440181,
-        "gain": 1892683,
+        "viewCount": 129610604,
+        "gain": 1751603,
         "publishedAtText": "2026.10.23"
-      },
-      {
-        "videoId": "IQI2qaqHFlg",
-        "title": "GiiiRIP",
-        "channelTitle": "BIGBANG - Topic",
-        "publishedAt": "2026-11-20T05:02:15Z",
-        "thumbnail": "https://i.ytimg.com/vi/IQI2qaqHFlg/mqdefault.jpg",
-        "viewCount": 13633677,
-        "gain": 1750741,
-        "publishedAtText": "2026.11.20"
-      },
-      {
-        "videoId": "rodFpxo7wkE",
-        "title": "With",
-        "channelTitle": "RESCENE - Topic",
-        "publishedAt": "2026-11-03T09:05:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/rodFpxo7wkE/mqdefault.jpg",
-        "viewCount": 17030429,
-        "gain": 1742479,
-        "publishedAtText": "2026.11.03"
       },
       {
         "videoId": "rsNhWkC4neE",
@@ -1191,8 +1171,8 @@
         "channelTitle": "STARSHIP",
         "publishedAt": "2026-10-19T09:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/rsNhWkC4neE/mqdefault.jpg",
-        "viewCount": 34202539,
-        "gain": 1721946,
+        "viewCount": 34381361,
+        "gain": 1661909,
         "publishedAtText": "2026.10.19"
       },
       {
@@ -1201,19 +1181,29 @@
         "channelTitle": "MovieGasm‍․com",
         "publishedAt": "2026-10-24T21:55:04Z",
         "thumbnail": "https://i.ytimg.com/vi/7bU4ojt7WGU/mqdefault.jpg",
-        "viewCount": 18752456,
-        "gain": 1591593,
+        "viewCount": 18970426,
+        "gain": 1618648,
         "publishedAtText": "2026.10.25"
       },
       {
-        "videoId": "nxdxwZztGj0",
-        "title": "I’m gonna TOESA (Narr. KIAN84)",
-        "channelTitle": "SOYEON - Topic",
-        "publishedAt": "2026-09-07T09:04:51Z",
-        "thumbnail": "https://i.ytimg.com/vi/nxdxwZztGj0/mqdefault.jpg",
-        "viewCount": 33083373,
-        "gain": 1301893,
-        "publishedAtText": "2026.09.07"
+        "videoId": "rodFpxo7wkE",
+        "title": "With",
+        "channelTitle": "RESCENE - Topic",
+        "publishedAt": "2026-11-03T09:05:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/rodFpxo7wkE/mqdefault.jpg",
+        "viewCount": 17162815,
+        "gain": 1578454,
+        "publishedAtText": "2026.11.03"
+      },
+      {
+        "videoId": "IQI2qaqHFlg",
+        "title": "GiiiRIP",
+        "channelTitle": "BIGBANG - Topic",
+        "publishedAt": "2026-11-20T05:02:15Z",
+        "thumbnail": "https://i.ytimg.com/vi/IQI2qaqHFlg/mqdefault.jpg",
+        "viewCount": 13764715,
+        "gain": 1555590,
+        "publishedAtText": "2026.11.20"
       },
       {
         "videoId": "KGK2KZOFAPE",
@@ -1221,9 +1211,19 @@
         "channelTitle": "STONE MUSIC",
         "publishedAt": "2026-10-13T09:00:16Z",
         "thumbnail": "https://i.ytimg.com/vi/KGK2KZOFAPE/mqdefault.jpg",
-        "viewCount": 24506379,
-        "gain": 1297149,
+        "viewCount": 24728730,
+        "gain": 1323081,
         "publishedAtText": "2026.10.13"
+      },
+      {
+        "videoId": "nxdxwZztGj0",
+        "title": "I’m gonna TOESA (Narr. KIAN84)",
+        "channelTitle": "SOYEON - Topic",
+        "publishedAt": "2026-09-07T09:04:51Z",
+        "thumbnail": "https://i.ytimg.com/vi/nxdxwZztGj0/mqdefault.jpg",
+        "viewCount": 33179189,
+        "gain": 1188955,
+        "publishedAtText": "2026.09.07"
       },
       {
         "videoId": "dND8ysuZqlA",
@@ -1231,8 +1231,8 @@
         "channelTitle": "JISOO",
         "publishedAt": "2026-11-05T12:00:20Z",
         "thumbnail": "https://i.ytimg.com/vi/dND8ysuZqlA/mqdefault.jpg",
-        "viewCount": 15832148,
-        "gain": 1204687,
+        "viewCount": 15944481,
+        "gain": 1132318,
         "publishedAtText": "2026.11.05"
       },
       {
@@ -1241,8 +1241,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-11-16T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/M9G4guYg-i8/mqdefault.jpg",
-        "viewCount": 35349499,
-        "gain": 1170070,
+        "viewCount": 35463429,
+        "gain": 1094564,
         "publishedAtText": "2026.11.16"
       },
       {
@@ -1251,8 +1251,8 @@
         "channelTitle": "ILLIT",
         "publishedAt": "2026-10-22T09:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/6ruo4VVRjvo/mqdefault.jpg",
-        "viewCount": 14235858,
-        "gain": 1126800,
+        "viewCount": 14360126,
+        "gain": 1090422,
         "publishedAtText": "2026.10.22"
       },
       {
@@ -1261,19 +1261,9 @@
         "channelTitle": "JISOO",
         "publishedAt": "2026-10-29T23:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/Pksr9T8m_aA/mqdefault.jpg",
-        "viewCount": 41505332,
-        "gain": 1115368,
+        "viewCount": 41606562,
+        "gain": 1031920,
         "publishedAtText": "2026.10.30"
-      },
-      {
-        "videoId": "hMapmHG0nIs",
-        "title": "skibidi toilet 83 (part 2)",
-        "channelTitle": "skibidi",
-        "publishedAt": "2026-11-20T14:30:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/hMapmHG0nIs/mqdefault.jpg",
-        "viewCount": 15837707,
-        "gain": 880383,
-        "publishedAtText": "2026.11.20"
       },
       {
         "videoId": "rz1B4B2yBZY",
@@ -1281,9 +1271,19 @@
         "channelTitle": "Rockstar Games",
         "publishedAt": "2026-10-15T13:00:26Z",
         "thumbnail": "https://i.ytimg.com/vi/rz1B4B2yBZY/mqdefault.jpg",
-        "viewCount": 90862003,
-        "gain": 861108,
+        "viewCount": 90937349,
+        "gain": 806618,
         "publishedAtText": "2026.10.15"
+      },
+      {
+        "videoId": "hMapmHG0nIs",
+        "title": "skibidi toilet 83 (part 2)",
+        "channelTitle": "skibidi",
+        "publishedAt": "2026-11-20T14:30:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/hMapmHG0nIs/mqdefault.jpg",
+        "viewCount": 15908573,
+        "gain": 795527,
+        "publishedAtText": "2026.11.20"
       },
       {
         "videoId": "Cu6JU-kNmOU",
@@ -1291,19 +1291,9 @@
         "channelTitle": "MORE VISION",
         "publishedAt": "2026-10-21T09:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/Cu6JU-kNmOU/mqdefault.jpg",
-        "viewCount": 18320585,
-        "gain": 802375,
+        "viewCount": 18394336,
+        "gain": 751907,
         "publishedAtText": "2026.10.21"
-      },
-      {
-        "videoId": "SGovymtCzvA",
-        "title": "ATEEZ(에이티즈) - 'UP' Official MV",
-        "channelTitle": "KQ ENTERTAINMENT",
-        "publishedAt": "2026-11-13T05:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/SGovymtCzvA/mqdefault.jpg",
-        "viewCount": 37974500,
-        "gain": 774311,
-        "publishedAtText": "2026.11.13"
       },
       {
         "videoId": "7mDDM0eBWR0",
@@ -1311,29 +1301,19 @@
         "channelTitle": "i-dle (아이들)",
         "publishedAt": "2026-09-07T09:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/7mDDM0eBWR0/mqdefault.jpg",
-        "viewCount": 32923265,
-        "gain": 763952,
+        "viewCount": 32983586,
+        "gain": 713403,
         "publishedAtText": "2026.09.07"
       },
       {
-        "videoId": "dE_Ro8Sac2M",
-        "title": "ENHYPEN (엔하이픈) 'I Want You' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-11-13T14:57:11Z",
-        "thumbnail": "https://i.ytimg.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
-        "viewCount": 26224425,
-        "gain": 693124,
+        "videoId": "SGovymtCzvA",
+        "title": "ATEEZ(에이티즈) - 'UP' Official MV",
+        "channelTitle": "KQ ENTERTAINMENT",
+        "publishedAt": "2026-11-13T05:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/SGovymtCzvA/mqdefault.jpg",
+        "viewCount": 38041076,
+        "gain": 704840,
         "publishedAtText": "2026.11.13"
-      },
-      {
-        "videoId": "pey3E47eSc8",
-        "title": "RESCENE (리센느) 'With' Official MV",
-        "channelTitle": "RESCENE",
-        "publishedAt": "2026-11-03T09:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/pey3E47eSc8/mqdefault.jpg",
-        "viewCount": 34478040,
-        "gain": 691813,
-        "publishedAtText": "2026.11.03"
       },
       {
         "videoId": "eJXL4-4m5nY",
@@ -1341,29 +1321,29 @@
         "channelTitle": "BANGTANTV",
         "publishedAt": "2026-09-25T15:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/eJXL4-4m5nY/mqdefault.jpg",
-        "viewCount": 16628811,
-        "gain": 679244,
+        "viewCount": 16699477,
+        "gain": 641432,
         "publishedAtText": "2026.09.26"
       },
       {
-        "videoId": "IHIt9S2DWcQ",
-        "title": "Dear my crazy soulmate",
-        "channelTitle": "IU - Topic",
-        "publishedAt": "2026-09-10T09:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/IHIt9S2DWcQ/mqdefault.jpg",
-        "viewCount": 19069617,
-        "gain": 645868,
-        "publishedAtText": "2026.09.10"
+        "videoId": "pey3E47eSc8",
+        "title": "RESCENE (리센느) 'With' Official MV",
+        "channelTitle": "RESCENE",
+        "publishedAt": "2026-11-03T09:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/pey3E47eSc8/mqdefault.jpg",
+        "viewCount": 34529311,
+        "gain": 624468,
+        "publishedAtText": "2026.11.03"
       },
       {
-        "videoId": "W-D8GSXg1W8",
-        "title": "ENHYPEN (엔하이픈) 'Bloody Paradise' Official Performance MV",
+        "videoId": "dE_Ro8Sac2M",
+        "title": "ENHYPEN (엔하이픈) 'I Want You' Official MV",
         "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-08-31T13:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/W-D8GSXg1W8/mqdefault.jpg",
-        "viewCount": 12273552,
-        "gain": 629580,
-        "publishedAtText": "2026.08.31"
+        "publishedAt": "2026-11-13T14:57:11Z",
+        "thumbnail": "https://i.ytimg.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
+        "viewCount": 26279026,
+        "gain": 618512,
+        "publishedAtText": "2026.11.13"
       },
       {
         "videoId": "fmanzOmbzI4",
@@ -1371,9 +1351,39 @@
         "channelTitle": "Stay Wild Reacts",
         "publishedAt": "2026-08-28T14:00:30Z",
         "thumbnail": "https://i.ytimg.com/vi/fmanzOmbzI4/mqdefault.jpg",
-        "viewCount": 11054293,
-        "gain": 622371,
+        "viewCount": 11112627,
+        "gain": 610301,
         "publishedAtText": "2026.08.28"
+      },
+      {
+        "videoId": "W-D8GSXg1W8",
+        "title": "ENHYPEN (엔하이픈) 'Bloody Paradise' Official Performance MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-08-31T13:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/W-D8GSXg1W8/mqdefault.jpg",
+        "viewCount": 12331622,
+        "gain": 593940,
+        "publishedAtText": "2026.08.31"
+      },
+      {
+        "videoId": "IHIt9S2DWcQ",
+        "title": "Dear my crazy soulmate",
+        "channelTitle": "IU - Topic",
+        "publishedAt": "2026-09-10T09:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/IHIt9S2DWcQ/mqdefault.jpg",
+        "viewCount": 19121597,
+        "gain": 586594,
+        "publishedAtText": "2026.09.10"
+      },
+      {
+        "videoId": "IrwfIXpBX7c",
+        "title": "편집으로 살리면 된다 멍멍멍멍!! | 예능의 기원 EP.5",
+        "channelTitle": "710house",
+        "publishedAt": "2026-12-09T09:00:17Z",
+        "thumbnail": "https://i.ytimg.com/vi/IrwfIXpBX7c/mqdefault.jpg",
+        "viewCount": 926443,
+        "gain": 538751,
+        "publishedAtText": "2026.12.09"
       },
       {
         "videoId": "pe-rk1ekb4w",
@@ -1381,19 +1391,9 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-11-09T08:58:07Z",
         "thumbnail": "https://i.ytimg.com/vi/pe-rk1ekb4w/mqdefault.jpg",
-        "viewCount": 12812475,
-        "gain": 494479,
+        "viewCount": 12859118,
+        "gain": 460821,
         "publishedAtText": "2026.11.09"
-      },
-      {
-        "videoId": "roHWN9fL2SM",
-        "title": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-10-19T09:00:04Z",
-        "thumbnail": "https://i.ytimg.com/vi/roHWN9fL2SM/mqdefault.jpg",
-        "viewCount": 28502049,
-        "gain": 468278,
-        "publishedAtText": "2026.10.19"
       },
       {
         "videoId": "Oae1ZnQ15gQ",
@@ -1401,19 +1401,19 @@
         "channelTitle": "MarvelKorea",
         "publishedAt": "2026-11-23T14:19:20Z",
         "thumbnail": "https://i.ytimg.com/vi/Oae1ZnQ15gQ/mqdefault.jpg",
-        "viewCount": 8670251,
-        "gain": 463190,
+        "viewCount": 8747364,
+        "gain": 444253,
         "publishedAtText": "2026.11.23"
       },
       {
-        "videoId": "v_71o1VU28o",
-        "title": "Crush (크러쉬) - 삐그덕 Live with 조이 (JOY)",
-        "channelTitle": "Crush",
-        "publishedAt": "2026-11-11T12:26:46Z",
-        "thumbnail": "https://i.ytimg.com/vi/v_71o1VU28o/mqdefault.jpg",
-        "viewCount": 8822427,
-        "gain": 454838,
-        "publishedAtText": "2026.11.11"
+        "videoId": "roHWN9fL2SM",
+        "title": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V",
+        "channelTitle": "JYP Entertainment",
+        "publishedAt": "2026-10-19T09:00:04Z",
+        "thumbnail": "https://i.ytimg.com/vi/roHWN9fL2SM/mqdefault.jpg",
+        "viewCount": 28540004,
+        "gain": 442780,
+        "publishedAtText": "2026.10.19"
       },
       {
         "videoId": "0JQ9k6kcKVs",
@@ -1421,8 +1421,8 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-11-20T05:00:03Z",
         "thumbnail": "https://i.ytimg.com/vi/0JQ9k6kcKVs/mqdefault.jpg",
-        "viewCount": 26358227,
-        "gain": 453492,
+        "viewCount": 26398736,
+        "gain": 417462,
         "publishedAtText": "2026.11.20"
       },
       {
@@ -1431,9 +1431,19 @@
         "channelTitle": "Fdc company",
         "publishedAt": "2026-10-12T05:46:58Z",
         "thumbnail": "https://i.ytimg.com/vi/fm5q4k1uYrM/mqdefault.jpg",
-        "viewCount": 8551265,
-        "gain": 435398,
+        "viewCount": 8565876,
+        "gain": 414391,
         "publishedAtText": "2026.10.12"
+      },
+      {
+        "videoId": "v_71o1VU28o",
+        "title": "Crush (크러쉬) - 삐그덕 Live with 조이 (JOY)",
+        "channelTitle": "Crush",
+        "publishedAt": "2026-11-11T12:26:46Z",
+        "thumbnail": "https://i.ytimg.com/vi/v_71o1VU28o/mqdefault.jpg",
+        "viewCount": 8857089,
+        "gain": 412251,
+        "publishedAtText": "2026.11.11"
       },
       {
         "videoId": "3gkSzjp-aoY",
@@ -1441,8 +1451,8 @@
         "channelTitle": "Mili",
         "publishedAt": "2026-10-04T11:00:07Z",
         "thumbnail": "https://i.ytimg.com/vi/3gkSzjp-aoY/mqdefault.jpg",
-        "viewCount": 9366684,
-        "gain": 400390,
+        "viewCount": 9404928,
+        "gain": 372088,
         "publishedAtText": "2026.10.04"
       },
       {
@@ -1451,8 +1461,8 @@
         "channelTitle": "BIG Naughty - Topic",
         "publishedAt": "2026-08-31T09:02:12Z",
         "thumbnail": "https://i.ytimg.com/vi/EIc13cn7tWo/mqdefault.jpg",
-        "viewCount": 11816734,
-        "gain": 393855,
+        "viewCount": 11848601,
+        "gain": 358844,
         "publishedAtText": "2026.08.31"
       },
       {
@@ -1461,8 +1471,8 @@
         "channelTitle": "Girls' Generation-HRS - Topic",
         "publishedAt": "2026-08-31T09:03:28Z",
         "thumbnail": "https://i.ytimg.com/vi/qxxOgqxosds/mqdefault.jpg",
-        "viewCount": 13803433,
-        "gain": 385475,
+        "viewCount": 13834746,
+        "gain": 354520,
         "publishedAtText": "2026.08.31"
       },
       {
@@ -1471,19 +1481,9 @@
         "channelTitle": "TOMORROW X TOGETHER OFFICIAL",
         "publishedAt": "2026-11-19T12:00:03Z",
         "thumbnail": "https://i.ytimg.com/vi/eOj92mF0-Eo/mqdefault.jpg",
-        "viewCount": 15732226,
-        "gain": 384243,
+        "viewCount": 15762813,
+        "gain": 354498,
         "publishedAtText": "2026.11.19"
-      },
-      {
-        "videoId": "sf02ugzPFE4",
-        "title": "JISOO - CLICK (Official MV)",
-        "channelTitle": "JISOO",
-        "publishedAt": "2026-09-04T04:00:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/sf02ugzPFE4/mqdefault.jpg",
-        "viewCount": 59577943,
-        "gain": 371662,
-        "publishedAtText": "2026.09.04"
       },
       {
         "videoId": "uwfa-gyubSg",
@@ -1491,9 +1491,19 @@
         "channelTitle": "KATSEYEVEVO",
         "publishedAt": "2026-09-27T06:57:47Z",
         "thumbnail": "https://i.ytimg.com/vi/uwfa-gyubSg/mqdefault.jpg",
-        "viewCount": 14100134,
-        "gain": 355238,
+        "viewCount": 14142946,
+        "gain": 350111,
         "publishedAtText": "2026.09.27"
+      },
+      {
+        "videoId": "sf02ugzPFE4",
+        "title": "JISOO - CLICK (Official MV)",
+        "channelTitle": "JISOO",
+        "publishedAt": "2026-09-04T04:00:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/sf02ugzPFE4/mqdefault.jpg",
+        "viewCount": 59611806,
+        "gain": 347261,
+        "publishedAtText": "2026.09.04"
       },
       {
         "videoId": "Y1Lah0BM0KQ",
@@ -1501,8 +1511,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-09-10T14:58:07Z",
         "thumbnail": "https://i.ytimg.com/vi/Y1Lah0BM0KQ/mqdefault.jpg",
-        "viewCount": 19989931,
-        "gain": 349157,
+        "viewCount": 20024259,
+        "gain": 329116,
         "publishedAtText": "2026.09.10"
       },
       {
@@ -1511,8 +1521,8 @@
         "channelTitle": "SMTOWN",
         "publishedAt": "2026-11-09T09:00:20Z",
         "thumbnail": "https://i.ytimg.com/vi/wG7pnZttup8/mqdefault.jpg",
-        "viewCount": 28884189,
-        "gain": 347878,
+        "viewCount": 28908527,
+        "gain": 308858,
         "publishedAtText": "2026.11.09"
       },
       {
@@ -1521,8 +1531,8 @@
         "channelTitle": "ROSÉ",
         "publishedAt": "2026-09-17T23:00:06Z",
         "thumbnail": "https://i.ytimg.com/vi/Lufa9QAFFeY/mqdefault.jpg",
-        "viewCount": 58389186,
-        "gain": 327153,
+        "viewCount": 58419602,
+        "gain": 304916,
         "publishedAtText": "2026.09.18"
       },
       {
@@ -1531,8 +1541,8 @@
         "channelTitle": "Eve",
         "publishedAt": "2026-10-02T10:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/2rhLKnWCo6Y/mqdefault.jpg",
-        "viewCount": 8455877,
-        "gain": 314638,
+        "viewCount": 8484079,
+        "gain": 291785,
         "publishedAtText": "2026.10.02"
       },
       {
@@ -1541,8 +1551,8 @@
         "channelTitle": "League of Legends",
         "publishedAt": "2026-10-09T00:55:10Z",
         "thumbnail": "https://i.ytimg.com/vi/mlFxxNsExJc/mqdefault.jpg",
-        "viewCount": 48812717,
-        "gain": 311184,
+        "viewCount": 48840937,
+        "gain": 285393,
         "publishedAtText": "2026.10.09"
       },
       {
@@ -1551,8 +1561,8 @@
         "channelTitle": "TREASURE (트레저)",
         "publishedAt": "2026-11-02T09:10:03Z",
         "thumbnail": "https://i.ytimg.com/vi/u_hpZueWI9g/mqdefault.jpg",
-        "viewCount": 113769254,
-        "gain": 310060,
+        "viewCount": 113792953,
+        "gain": 279311,
         "publishedAtText": "2026.11.02"
       },
       {
@@ -1561,19 +1571,9 @@
         "channelTitle": "VALORANT",
         "publishedAt": "2026-09-16T12:35:26Z",
         "thumbnail": "https://i.ytimg.com/vi/x8jAY2CoOBg/mqdefault.jpg",
-        "viewCount": 16462655,
-        "gain": 291551,
+        "viewCount": 16490946,
+        "gain": 270485,
         "publishedAtText": "2026.09.16"
-      },
-      {
-        "videoId": "javQvZ0ADx0",
-        "title": "skibidi toilet 82",
-        "channelTitle": "skibidi",
-        "publishedAt": "2026-10-09T14:00:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/javQvZ0ADx0/mqdefault.jpg",
-        "viewCount": 13350695,
-        "gain": 270517,
-        "publishedAtText": "2026.10.09"
       },
       {
         "videoId": "t6ySEQzL1yE",
@@ -1581,9 +1581,19 @@
         "channelTitle": "Brawl Stars",
         "publishedAt": "2026-11-02T08:00:26Z",
         "thumbnail": "https://i.ytimg.com/vi/t6ySEQzL1yE/mqdefault.jpg",
-        "viewCount": 12200070,
-        "gain": 264736,
+        "viewCount": 12213078,
+        "gain": 260949,
         "publishedAtText": "2026.11.02"
+      },
+      {
+        "videoId": "javQvZ0ADx0",
+        "title": "skibidi toilet 82",
+        "channelTitle": "skibidi",
+        "publishedAt": "2026-10-09T14:00:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/javQvZ0ADx0/mqdefault.jpg",
+        "viewCount": 13372006,
+        "gain": 245250,
+        "publishedAtText": "2026.10.09"
       },
       {
         "videoId": "lQ-w9M447w0",
@@ -1591,19 +1601,9 @@
         "channelTitle": "THEBLACKLABEL",
         "publishedAt": "2026-09-28T09:00:08Z",
         "thumbnail": "https://i.ytimg.com/vi/lQ-w9M447w0/mqdefault.jpg",
-        "viewCount": 18079649,
-        "gain": 238647,
+        "viewCount": 18099050,
+        "gain": 216248,
         "publishedAtText": "2026.09.28"
-      },
-      {
-        "videoId": "3RwRrxiG5j4",
-        "title": "IU 'Dear my crazy soulmate' Live Clip",
-        "channelTitle": "이지금 [IU Official]",
-        "publishedAt": "2026-09-23T09:00:38Z",
-        "thumbnail": "https://i.ytimg.com/vi/3RwRrxiG5j4/mqdefault.jpg",
-        "viewCount": 12549832,
-        "gain": 227397,
-        "publishedAtText": "2026.09.23"
       },
       {
         "videoId": "fjlgz-JdthU",
@@ -1611,9 +1611,29 @@
         "channelTitle": "Keshav Shashi Vlogs",
         "publishedAt": "2026-10-01T09:46:21Z",
         "thumbnail": "https://i.ytimg.com/vi/fjlgz-JdthU/mqdefault.jpg",
-        "viewCount": 24155763,
-        "gain": 226077,
+        "viewCount": 24179877,
+        "gain": 214880,
         "publishedAtText": "2026.10.01"
+      },
+      {
+        "videoId": "3RwRrxiG5j4",
+        "title": "IU 'Dear my crazy soulmate' Live Clip",
+        "channelTitle": "이지금 [IU Official]",
+        "publishedAt": "2026-09-23T09:00:38Z",
+        "thumbnail": "https://i.ytimg.com/vi/3RwRrxiG5j4/mqdefault.jpg",
+        "viewCount": 12568719,
+        "gain": 208021,
+        "publishedAtText": "2026.09.23"
+      },
+      {
+        "videoId": "iNMvUYjaieA",
+        "title": "EVAN (에반) 'Death of Me' Official MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-09-07T08:59:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/iNMvUYjaieA/mqdefault.jpg",
+        "viewCount": 16262314,
+        "gain": 206077,
+        "publishedAtText": "2026.09.07"
       },
       {
         "videoId": "s4UW__ysPEM",
@@ -1621,8 +1641,8 @@
         "channelTitle": "Fujii Kaze",
         "publishedAt": "2026-09-17T11:00:32Z",
         "thumbnail": "https://i.ytimg.com/vi/s4UW__ysPEM/mqdefault.jpg",
-        "viewCount": 8445296,
-        "gain": 221811,
+        "viewCount": 8462753,
+        "gain": 199932,
         "publishedAtText": "2026.09.17"
       },
       {
@@ -1631,49 +1651,9 @@
         "channelTitle": "D.O. - Topic",
         "publishedAt": "2026-09-08T09:02:15Z",
         "thumbnail": "https://i.ytimg.com/vi/svHUxtHIljw/mqdefault.jpg",
-        "viewCount": 8387767,
-        "gain": 220862,
+        "viewCount": 8404729,
+        "gain": 197194,
         "publishedAtText": "2026.09.08"
-      },
-      {
-        "videoId": "iNMvUYjaieA",
-        "title": "EVAN (에반) 'Death of Me' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-09-07T08:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/iNMvUYjaieA/mqdefault.jpg",
-        "viewCount": 16240068,
-        "gain": 218794,
-        "publishedAtText": "2026.09.07"
-      },
-      {
-        "videoId": "jvnKh_znwuE",
-        "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
-        "channelTitle": "IGN",
-        "publishedAt": "2026-12-04T23:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/jvnKh_znwuE/mqdefault.jpg",
-        "viewCount": 10581307,
-        "gain": 211533,
-        "publishedAtText": "2026.12.05"
-      },
-      {
-        "videoId": "SJVmeJaS44s",
-        "title": "Harry Potter and the Philosopher's Stone | Official Teaser Trailer | HBO Max",
-        "channelTitle": "Harry Potter",
-        "publishedAt": "2026-09-02T15:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/SJVmeJaS44s/mqdefault.jpg",
-        "viewCount": 14056493,
-        "gain": 208254,
-        "publishedAtText": "2026.09.03"
-      },
-      {
-        "videoId": "jLCo8597v_g",
-        "title": "CLICK",
-        "channelTitle": "JISOO - Topic",
-        "publishedAt": "2026-09-04T04:03:29Z",
-        "thumbnail": "https://i.ytimg.com/vi/jLCo8597v_g/mqdefault.jpg",
-        "viewCount": 8660412,
-        "gain": 185989,
-        "publishedAtText": "2026.09.04"
       },
       {
         "videoId": "8aKR2Ho--5k",
@@ -1681,19 +1661,29 @@
         "channelTitle": "THEBLACKLABEL",
         "publishedAt": "2026-10-12T08:59:59Z",
         "thumbnail": "https://i.ytimg.com/vi/8aKR2Ho--5k/mqdefault.jpg",
-        "viewCount": 31829648,
-        "gain": 185244,
+        "viewCount": 31846615,
+        "gain": 173109,
         "publishedAtText": "2026.10.12"
       },
       {
-        "videoId": "nKIHsEACPbg",
-        "title": "C컵 긁는 E컵 #스케치코미디 #유머 #숏드라마 #예능#재미",
-        "channelTitle": "와글와글",
-        "publishedAt": "2026-11-10T08:33:20Z",
-        "thumbnail": "https://i.ytimg.com/vi/nKIHsEACPbg/mqdefault.jpg",
-        "viewCount": 7922434,
-        "gain": 172074,
-        "publishedAtText": "2026.11.10"
+        "videoId": "jLCo8597v_g",
+        "title": "CLICK",
+        "channelTitle": "JISOO - Topic",
+        "publishedAt": "2026-09-04T04:03:29Z",
+        "thumbnail": "https://i.ytimg.com/vi/jLCo8597v_g/mqdefault.jpg",
+        "viewCount": 8676973,
+        "gain": 171205,
+        "publishedAtText": "2026.09.04"
+      },
+      {
+        "videoId": "SJVmeJaS44s",
+        "title": "Harry Potter and the Philosopher's Stone | Official Teaser Trailer | HBO Max",
+        "channelTitle": "Harry Potter",
+        "publishedAt": "2026-09-02T15:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/SJVmeJaS44s/mqdefault.jpg",
+        "viewCount": 14077443,
+        "gain": 163451,
+        "publishedAtText": "2026.09.03"
       },
       {
         "videoId": "FNbT75NoaAI",
@@ -1701,8 +1691,8 @@
         "channelTitle": "J97",
         "publishedAt": "2026-08-29T13:30:06Z",
         "thumbnail": "https://i.ytimg.com/vi/FNbT75NoaAI/mqdefault.jpg",
-        "viewCount": 8904000,
-        "gain": 166894,
+        "viewCount": 8917104,
+        "gain": 158225,
         "publishedAtText": "2026.08.29"
       },
       {
@@ -1711,9 +1701,19 @@
         "channelTitle": "SMTOWN",
         "publishedAt": "2026-08-31T09:00:11Z",
         "thumbnail": "https://i.ytimg.com/vi/oAwzFFEYm38/mqdefault.jpg",
-        "viewCount": 17443674,
-        "gain": 162903,
+        "viewCount": 17457831,
+        "gain": 150129,
         "publishedAtText": "2026.08.31"
+      },
+      {
+        "videoId": "nKIHsEACPbg",
+        "title": "C컵 긁는 E컵 #스케치코미디 #유머 #숏드라마 #예능#재미",
+        "channelTitle": "와글와글",
+        "publishedAt": "2026-11-10T08:33:20Z",
+        "thumbnail": "https://i.ytimg.com/vi/nKIHsEACPbg/mqdefault.jpg",
+        "viewCount": 7931270,
+        "gain": 147234,
+        "publishedAtText": "2026.11.10"
       },
       {
         "videoId": "xIlFjHHUfI0",
@@ -1721,19 +1721,9 @@
         "channelTitle": "SMTOWN",
         "publishedAt": "2026-10-12T09:00:13Z",
         "thumbnail": "https://i.ytimg.com/vi/xIlFjHHUfI0/mqdefault.jpg",
-        "viewCount": 25751671,
-        "gain": 158553,
+        "viewCount": 25765008,
+        "gain": 146865,
         "publishedAtText": "2026.10.12"
-      },
-      {
-        "videoId": "RgkoXU4BlOE",
-        "title": "RIIZE 라이즈 'Insomnia' MV",
-        "channelTitle": "SMTOWN",
-        "publishedAt": "2026-10-25T15:00:04Z",
-        "thumbnail": "https://i.ytimg.com/vi/RgkoXU4BlOE/mqdefault.jpg",
-        "viewCount": 15816924,
-        "gain": 153626,
-        "publishedAtText": "2026.10.26"
       },
       {
         "videoId": "3MPUCncZBR0",
@@ -1741,9 +1731,29 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-11-02T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/3MPUCncZBR0/mqdefault.jpg",
-        "viewCount": 19143086,
-        "gain": 151938,
+        "viewCount": 19159356,
+        "gain": 146653,
         "publishedAtText": "2026.11.02"
+      },
+      {
+        "videoId": "RgkoXU4BlOE",
+        "title": "RIIZE 라이즈 'Insomnia' MV",
+        "channelTitle": "SMTOWN",
+        "publishedAt": "2026-10-25T15:00:04Z",
+        "thumbnail": "https://i.ytimg.com/vi/RgkoXU4BlOE/mqdefault.jpg",
+        "viewCount": 15828794,
+        "gain": 138016,
+        "publishedAtText": "2026.10.26"
+      },
+      {
+        "videoId": "jvnKh_znwuE",
+        "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+        "channelTitle": "IGN",
+        "publishedAt": "2026-12-04T23:59:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/jvnKh_znwuE/mqdefault.jpg",
+        "viewCount": 10588001,
+        "gain": 135851,
+        "publishedAtText": "2026.12.05"
       },
       {
         "videoId": "UfNu7pcR0e8",
@@ -1751,19 +1761,9 @@
         "channelTitle": "Marvel Entertainment",
         "publishedAt": "2026-10-25T00:00:00Z",
         "thumbnail": "https://i.ytimg.com/vi/UfNu7pcR0e8/mqdefault.jpg",
-        "viewCount": 22741217,
-        "gain": 130575,
+        "viewCount": 22759844,
+        "gain": 127168,
         "publishedAtText": "2026.10.25"
-      },
-      {
-        "videoId": "JU67LGykc1s",
-        "title": "조회수 망해서 시즌 2로 개편한 한국인능력시험 | 예능의 기원 EP.4",
-        "channelTitle": "710house",
-        "publishedAt": "2026-12-02T09:00:27Z",
-        "thumbnail": "https://i.ytimg.com/vi/JU67LGykc1s/mqdefault.jpg",
-        "viewCount": 563257,
-        "gain": 129933,
-        "publishedAtText": "2026.12.02"
       },
       {
         "videoId": "RdUV9Ms5GM4",
@@ -1771,19 +1771,9 @@
         "channelTitle": "이지금 [IU Official]",
         "publishedAt": "2026-09-10T09:00:38Z",
         "thumbnail": "https://i.ytimg.com/vi/RdUV9Ms5GM4/mqdefault.jpg",
-        "viewCount": 62236890,
-        "gain": 127534,
+        "viewCount": 62248337,
+        "gain": 118144,
         "publishedAtText": "2026.09.10"
-      },
-      {
-        "videoId": "yRJ1Bp29jPA",
-        "title": "리트냥이 검정 노쇼에 세상이 무너진 리트강사 #이진우 #리트 #수능 #예능레전드 #예능",
-        "channelTitle": "이슈모음집",
-        "publishedAt": "2026-11-19T04:28:36Z",
-        "thumbnail": "https://i.ytimg.com/vi/yRJ1Bp29jPA/mqdefault.jpg",
-        "viewCount": 9389616,
-        "gain": 125406,
-        "publishedAtText": "2026.11.19"
       },
       {
         "videoId": "hdwGWGSfABA",
@@ -1791,9 +1781,19 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-10-19T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/hdwGWGSfABA/mqdefault.jpg",
-        "viewCount": 15701036,
-        "gain": 116420,
+        "viewCount": 15710781,
+        "gain": 109141,
         "publishedAtText": "2026.10.19"
+      },
+      {
+        "videoId": "nP1xjFX86Po",
+        "title": "IU '이 별로부터(Unknown Planet)' MV",
+        "channelTitle": "이지금 [IU Official]",
+        "publishedAt": "2026-09-15T14:59:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/nP1xjFX86Po/mqdefault.jpg",
+        "viewCount": 100635496,
+        "gain": 87138,
+        "publishedAtText": "2026.09.15"
       },
       {
         "videoId": "F-NcvXY8_vU",
@@ -1801,8 +1801,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-09-08T08:59:59Z",
         "thumbnail": "https://i.ytimg.com/vi/F-NcvXY8_vU/mqdefault.jpg",
-        "viewCount": 24271085,
-        "gain": 107202,
+        "viewCount": 24279960,
+        "gain": 87113,
         "publishedAtText": "2026.09.08"
       },
       {
@@ -1811,59 +1811,19 @@
         "channelTitle": "모든정보통",
         "publishedAt": "2026-09-29T00:32:29Z",
         "thumbnail": "https://i.ytimg.com/vi/lwv20vuXawY/mqdefault.jpg",
-        "viewCount": 9285547,
-        "gain": 99397,
+        "viewCount": 9290365,
+        "gain": 83047,
         "publishedAtText": "2026.09.29"
       },
       {
-        "videoId": "nP1xjFX86Po",
-        "title": "IU '이 별로부터(Unknown Planet)' MV",
-        "channelTitle": "이지금 [IU Official]",
-        "publishedAt": "2026-09-15T14:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/nP1xjFX86Po/mqdefault.jpg",
-        "viewCount": 100626182,
-        "gain": 91077,
-        "publishedAtText": "2026.09.15"
-      },
-      {
-        "videoId": "KQM9hYlMXsI",
-        "title": "ALLDAY PROJECT - ‘DO IT LIKE THIS’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-09-24T09:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/KQM9hYlMXsI/mqdefault.jpg",
-        "viewCount": 8870568,
-        "gain": 82177,
-        "publishedAtText": "2026.09.24"
-      },
-      {
-        "videoId": "WI4__7z_dJw",
-        "title": "BOYNEXTDOOR (보이넥스트도어) 'ANIMAL' Official MV",
-        "channelTitle": "HYBE LABELS",
-        "publishedAt": "2026-09-28T08:59:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/WI4__7z_dJw/mqdefault.jpg",
-        "viewCount": 12510078,
-        "gain": 80230,
-        "publishedAtText": "2026.09.28"
-      },
-      {
-        "videoId": "10_1vuZAeP0",
-        "title": "Xdinary Heroes(엑스디너리 히어로즈) \"Obsessed with Youth\" M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-10-12T09:00:01Z",
-        "thumbnail": "https://i.ytimg.com/vi/10_1vuZAeP0/mqdefault.jpg",
-        "viewCount": 10450944,
-        "gain": 80059,
-        "publishedAtText": "2026.10.12"
-      },
-      {
-        "videoId": "g-ENGtJe6Ag",
-        "title": "꼰대의 강요를 젠틀하게 거절하는 덱스 #덱스 #예능레전드 #예능",
-        "channelTitle": "아우성",
-        "publishedAt": "2026-09-25T06:47:48Z",
-        "thumbnail": "https://i.ytimg.com/vi/g-ENGtJe6Ag/mqdefault.jpg",
-        "viewCount": 12677863,
-        "gain": 75505,
-        "publishedAtText": "2026.09.25"
+        "videoId": "yRJ1Bp29jPA",
+        "title": "리트냥이 검정 노쇼에 세상이 무너진 리트강사 #이진우 #리트 #수능 #예능레전드 #예능",
+        "channelTitle": "이슈모음집",
+        "publishedAt": "2026-11-19T04:28:36Z",
+        "thumbnail": "https://i.ytimg.com/vi/yRJ1Bp29jPA/mqdefault.jpg",
+        "viewCount": 9395492,
+        "gain": 82206,
+        "publishedAtText": "2026.11.19"
       },
       {
         "videoId": "PfSHrPMW4UU",
@@ -1871,18 +1831,38 @@
         "channelTitle": "Brawl Stars",
         "publishedAt": "2026-10-31T16:00:07Z",
         "thumbnail": "https://i.ytimg.com/vi/PfSHrPMW4UU/mqdefault.jpg",
-        "viewCount": 8514489,
-        "gain": 73790,
+        "viewCount": 8525314,
+        "gain": 78393,
         "publishedAtText": "2026.11.01"
       },
       {
-        "videoId": "TBmE7m0yEwY",
-        "title": "PLAVE 'Star Trace' M/V",
-        "channelTitle": "PLAVE 플레이브",
-        "publishedAt": "2026-10-12T09:00:08Z",
-        "thumbnail": "https://i.ytimg.com/vi/TBmE7m0yEwY/mqdefault.jpg",
-        "viewCount": 17463555,
-        "gain": 69203,
+        "videoId": "WI4__7z_dJw",
+        "title": "BOYNEXTDOOR (보이넥스트도어) 'ANIMAL' Official MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-09-28T08:59:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/WI4__7z_dJw/mqdefault.jpg",
+        "viewCount": 12518047,
+        "gain": 76521,
+        "publishedAtText": "2026.09.28"
+      },
+      {
+        "videoId": "KQM9hYlMXsI",
+        "title": "ALLDAY PROJECT - ‘DO IT LIKE THIS’ M/V",
+        "channelTitle": "THEBLACKLABEL",
+        "publishedAt": "2026-09-24T09:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/KQM9hYlMXsI/mqdefault.jpg",
+        "viewCount": 8878059,
+        "gain": 75794,
+        "publishedAtText": "2026.09.24"
+      },
+      {
+        "videoId": "10_1vuZAeP0",
+        "title": "Xdinary Heroes(엑스디너리 히어로즈) \"Obsessed with Youth\" M/V",
+        "channelTitle": "JYP Entertainment",
+        "publishedAt": "2026-10-12T09:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/10_1vuZAeP0/mqdefault.jpg",
+        "viewCount": 10458509,
+        "gain": 73844,
         "publishedAtText": "2026.10.12"
       },
       {
@@ -1891,9 +1871,19 @@
         "channelTitle": "Brawl Stars",
         "publishedAt": "2026-10-19T07:59:54Z",
         "thumbnail": "https://i.ytimg.com/vi/MbTOws2vn3k/mqdefault.jpg",
-        "viewCount": 9235043,
-        "gain": 66912,
+        "viewCount": 9241309,
+        "gain": 65438,
         "publishedAtText": "2026.10.19"
+      },
+      {
+        "videoId": "TBmE7m0yEwY",
+        "title": "PLAVE 'Star Trace' M/V",
+        "channelTitle": "PLAVE 플레이브",
+        "publishedAt": "2026-10-12T09:00:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/TBmE7m0yEwY/mqdefault.jpg",
+        "viewCount": 17468967,
+        "gain": 61341,
+        "publishedAtText": "2026.10.12"
       },
       {
         "videoId": "1Qx6ktR3CEk",
@@ -1901,9 +1891,19 @@
         "channelTitle": "THEBLACKLABEL",
         "publishedAt": "2026-09-21T09:00:00Z",
         "thumbnail": "https://i.ytimg.com/vi/1Qx6ktR3CEk/mqdefault.jpg",
-        "viewCount": 13733943,
-        "gain": 64446,
+        "viewCount": 13740185,
+        "gain": 59964,
         "publishedAtText": "2026.09.21"
+      },
+      {
+        "videoId": "g-ENGtJe6Ag",
+        "title": "꼰대의 강요를 젠틀하게 거절하는 덱스 #덱스 #예능레전드 #예능",
+        "channelTitle": "아우성",
+        "publishedAt": "2026-09-25T06:47:48Z",
+        "thumbnail": "https://i.ytimg.com/vi/g-ENGtJe6Ag/mqdefault.jpg",
+        "viewCount": 12679907,
+        "gain": 58790,
+        "publishedAtText": "2026.09.25"
       },
       {
         "videoId": "ezRoEK2ttw0",
@@ -1911,8 +1911,8 @@
         "channelTitle": "이지금 [IU Official]",
         "publishedAt": "2026-09-17T09:00:13Z",
         "thumbnail": "https://i.ytimg.com/vi/ezRoEK2ttw0/mqdefault.jpg",
-        "viewCount": 10743033,
-        "gain": 50685,
+        "viewCount": 10748151,
+        "gain": 48374,
         "publishedAtText": "2026.09.17"
       },
       {
@@ -1921,29 +1921,9 @@
         "channelTitle": "Brawl Stars",
         "publishedAt": "2026-10-01T08:00:30Z",
         "thumbnail": "https://i.ytimg.com/vi/D-EgFgTJOgk/mqdefault.jpg",
-        "viewCount": 19678231,
-        "gain": 39667,
+        "viewCount": 19681143,
+        "gain": 37009,
         "publishedAtText": "2026.10.01"
-      },
-      {
-        "videoId": "_V4tf_5ivNM",
-        "title": "16년 만의 일본예능 동반 출연 (261203 ぽかぽか #JX)",
-        "channelTitle": "웅녀생정",
-        "publishedAt": "2026-12-03T14:39:45Z",
-        "thumbnail": "https://i.ytimg.com/vi/_V4tf_5ivNM/mqdefault.jpg",
-        "viewCount": 283656,
-        "gain": 31312,
-        "publishedAtText": "2026.12.03"
-      },
-      {
-        "videoId": "hw9-QjhMWHE",
-        "title": "[나혼자산다] 군침 도는 그 시절 비주얼 ㄷㄷ 유리 추억의 짜장 쫄볶이&야채빵 먹방 MBC261127방송 #나혼산 #유리",
-        "channelTitle": "픽잇 :Pick it",
-        "publishedAt": "2026-11-30T02:33:24Z",
-        "thumbnail": "https://i.ytimg.com/vi/hw9-QjhMWHE/mqdefault.jpg",
-        "viewCount": 622223,
-        "gain": 30034,
-        "publishedAtText": "2026.11.30"
       },
       {
         "videoId": "YTeFLKMnwjg",
@@ -1951,9 +1931,19 @@
         "channelTitle": "딩고 뮤직 / dingo music",
         "publishedAt": "2026-08-27T09:00:28Z",
         "thumbnail": "https://i.ytimg.com/vi/YTeFLKMnwjg/mqdefault.jpg",
-        "viewCount": 8096264,
-        "gain": 30030,
+        "viewCount": 8098966,
+        "gain": 28127,
         "publishedAtText": "2026.08.27"
+      },
+      {
+        "videoId": "KYVF1X7M8HM",
+        "title": "AI 여행 쇼츠 강의 듣지 마세요. 하루 400만원 번 꿀팁, 1시간 유료강의 싹 다 풉니다",
+        "channelTitle": "링밥의 쇼츠서당",
+        "publishedAt": "2026-11-26T08:00:11Z",
+        "thumbnail": "https://i.ytimg.com/vi/KYVF1X7M8HM/mqdefault.jpg",
+        "viewCount": 142128,
+        "gain": 26467,
+        "publishedAtText": "2026.11.26"
       },
       {
         "videoId": "0aITySxhz9g",
@@ -1961,8 +1951,8 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-10-06T09:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/0aITySxhz9g/mqdefault.jpg",
-        "viewCount": 13237528,
-        "gain": 22631,
+        "viewCount": 13239589,
+        "gain": 21317,
         "publishedAtText": "2026.10.06"
       },
       {
@@ -1971,8 +1961,8 @@
         "channelTitle": "KEYVITUP",
         "publishedAt": "2026-11-09T09:00:10Z",
         "thumbnail": "https://i.ytimg.com/vi/WsGPoUAVQ8Q/mqdefault.jpg",
-        "viewCount": 7625437,
-        "gain": 21838,
+        "viewCount": 7626918,
+        "gain": 19260,
         "publishedAtText": "2026.11.09"
       },
       {
@@ -1981,8 +1971,8 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-09-27T15:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/3bLurEgiD0c/mqdefault.jpg",
-        "viewCount": 14565845,
-        "gain": 19638,
+        "viewCount": 14567607,
+        "gain": 18506,
         "publishedAtText": "2026.09.28"
       },
       {
@@ -1991,8 +1981,8 @@
         "channelTitle": "올아워즈 ALL(H)OURS ",
         "publishedAt": "2026-09-10T09:00:12Z",
         "thumbnail": "https://i.ytimg.com/vi/UuoYKHIYq4Q/mqdefault.jpg",
-        "viewCount": 16896838,
-        "gain": 12635,
+        "viewCount": 16898113,
+        "gain": 11831,
         "publishedAtText": "2026.09.10"
       },
       {
@@ -2001,9 +1991,19 @@
         "channelTitle": "Nintendo 公式チャンネル",
         "publishedAt": "2026-09-09T15:25:38Z",
         "thumbnail": "https://i.ytimg.com/vi/avtRda5IgeY/mqdefault.jpg",
-        "viewCount": 9652976,
-        "gain": 9861,
+        "viewCount": 9653979,
+        "gain": 9429,
         "publishedAtText": "2026.09.10"
+      },
+      {
+        "videoId": "gKKPgJYyFVA",
+        "title": "제품명 시원하게 공개…소비자 환호 터졌다 / SBS / 모아보는 뉴스",
+        "channelTitle": "SBS 뉴스",
+        "publishedAt": "2026-08-23T00:00:01Z",
+        "thumbnail": "https://i.ytimg.com/vi/gKKPgJYyFVA/mqdefault.jpg",
+        "viewCount": 8762096,
+        "gain": 3482,
+        "publishedAtText": "2026.08.23"
       }
     ],
     "monthly": [
@@ -2013,19 +2013,9 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-10-26T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/V2V9-9VhYJo/mqdefault.jpg",
-        "viewCount": 69087805,
-        "gain": 37282902,
+        "viewCount": 69888495,
+        "gain": 36882316,
         "publishedAtText": "2026.10.26"
-      },
-      {
-        "videoId": "hX9S94XsySk",
-        "title": "The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)",
-        "channelTitle": "The Weeknd",
-        "publishedAt": "2026-11-12T16:00:33Z",
-        "thumbnail": "https://i.ytimg.com/vi/hX9S94XsySk/mqdefault.jpg",
-        "viewCount": 43968191,
-        "gain": 35130848,
-        "publishedAtText": "2026.11.13"
       },
       {
         "videoId": "FyS5dAywkEo",
@@ -2033,9 +2023,29 @@
         "channelTitle": "LISAOfficialVEVO",
         "publishedAt": "2026-09-04T00:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/FyS5dAywkEo/mqdefault.jpg",
-        "viewCount": 271413065,
-        "gain": 34079667,
+        "viewCount": 272383998,
+        "gain": 34361744,
         "publishedAtText": "2026.09.04"
+      },
+      {
+        "videoId": "hX9S94XsySk",
+        "title": "The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)",
+        "channelTitle": "The Weeknd",
+        "publishedAt": "2026-11-12T16:00:33Z",
+        "thumbnail": "https://i.ytimg.com/vi/hX9S94XsySk/mqdefault.jpg",
+        "viewCount": 44410280,
+        "gain": 33566678,
+        "publishedAtText": "2026.11.13"
+      },
+      {
+        "videoId": "M9G4guYg-i8",
+        "title": "TXT (투모로우바이투게더) 'Angel Bite' Official MV",
+        "channelTitle": "HYBE LABELS",
+        "publishedAt": "2026-11-16T08:58:08Z",
+        "thumbnail": "https://i.ytimg.com/vi/M9G4guYg-i8/mqdefault.jpg",
+        "viewCount": 35463429,
+        "gain": 33335777,
+        "publishedAtText": "2026.11.16"
       },
       {
         "videoId": "l2hgLYbBNhE",
@@ -2043,8 +2053,8 @@
         "channelTitle": "Sejal Gaba",
         "publishedAt": "2026-11-01T09:51:58Z",
         "thumbnail": "https://i.ytimg.com/vi/l2hgLYbBNhE/mqdefault.jpg",
-        "viewCount": 137573571,
-        "gain": 24501796,
+        "viewCount": 137749097,
+        "gain": 24110728,
         "publishedAtText": "2026.11.01"
       },
       {
@@ -2053,8 +2063,8 @@
         "channelTitle": "ILLIT - Topic",
         "publishedAt": "2026-10-26T09:00:33Z",
         "thumbnail": "https://i.ytimg.com/vi/qsqvJpOgrWw/mqdefault.jpg",
-        "viewCount": 37911295,
-        "gain": 22802593,
+        "viewCount": 38350048,
+        "gain": 22409509,
         "publishedAtText": "2026.10.26"
       },
       {
@@ -2063,8 +2073,8 @@
         "channelTitle": "League of Legends",
         "publishedAt": "2026-10-19T01:55:09Z",
         "thumbnail": "https://i.ytimg.com/vi/Mmw-PpWhKFg/mqdefault.jpg",
-        "viewCount": 72514277,
-        "gain": 19459062,
+        "viewCount": 72828493,
+        "gain": 18639221,
         "publishedAtText": "2026.10.19"
       },
       {
@@ -2073,8 +2083,8 @@
         "channelTitle": "A2O - Topic",
         "publishedAt": "2026-10-13T09:03:52Z",
         "thumbnail": "https://i.ytimg.com/vi/rlYOsUfpi3M/mqdefault.jpg",
-        "viewCount": 59137582,
-        "gain": 18533176,
+        "viewCount": 59444340,
+        "gain": 17986504,
         "publishedAtText": "2026.10.13"
       },
       {
@@ -2083,8 +2093,8 @@
         "channelTitle": "MEOMURU - Topic",
         "publishedAt": "2026-09-11T01:57:15Z",
         "thumbnail": "https://i.ytimg.com/vi/JJx_WQXOeK0/mqdefault.jpg",
-        "viewCount": 43863675,
-        "gain": 17598197,
+        "viewCount": 44200135,
+        "gain": 17185224,
         "publishedAtText": "2026.09.11"
       },
       {
@@ -2093,8 +2103,8 @@
         "channelTitle": "LISAOfficialVEVO",
         "publishedAt": "2026-10-23T04:00:07Z",
         "thumbnail": "https://i.ytimg.com/vi/-5ZXrO_lYSA/mqdefault.jpg",
-        "viewCount": 95024489,
-        "gain": 16347130,
+        "viewCount": 95344673,
+        "gain": 16390380,
         "publishedAtText": "2026.10.23"
       },
       {
@@ -2103,19 +2113,9 @@
         "channelTitle": "KQ ENTERTAINMENT",
         "publishedAt": "2026-10-23T04:00:02Z",
         "thumbnail": "https://i.ytimg.com/vi/iqQWCYMlMw0/mqdefault.jpg",
-        "viewCount": 46593207,
-        "gain": 13136292,
+        "viewCount": 46872411,
+        "gain": 12880316,
         "publishedAtText": "2026.10.23"
-      },
-      {
-        "videoId": "Pksr9T8m_aA",
-        "title": "JISOO - ADDICTED (Official MV)",
-        "channelTitle": "JISOO",
-        "publishedAt": "2026-10-29T23:00:09Z",
-        "thumbnail": "https://i.ytimg.com/vi/Pksr9T8m_aA/mqdefault.jpg",
-        "viewCount": 41505332,
-        "gain": 11703550,
-        "publishedAtText": "2026.10.30"
       },
       {
         "videoId": "J77i-E_0JWg",
@@ -2123,9 +2123,19 @@
         "channelTitle": "LISAOfficialVEVO",
         "publishedAt": "2026-09-11T19:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/J77i-E_0JWg/mqdefault.jpg",
-        "viewCount": 34772304,
-        "gain": 11648454,
+        "viewCount": 35207468,
+        "gain": 11971385,
         "publishedAtText": "2026.09.12"
+      },
+      {
+        "videoId": "Pksr9T8m_aA",
+        "title": "JISOO - ADDICTED (Official MV)",
+        "channelTitle": "JISOO",
+        "publishedAt": "2026-10-29T23:00:09Z",
+        "thumbnail": "https://i.ytimg.com/vi/Pksr9T8m_aA/mqdefault.jpg",
+        "viewCount": 41606562,
+        "gain": 11038495,
+        "publishedAtText": "2026.10.30"
       },
       {
         "videoId": "rz1B4B2yBZY",
@@ -2133,8 +2143,8 @@
         "channelTitle": "Rockstar Games",
         "publishedAt": "2026-10-15T13:00:26Z",
         "thumbnail": "https://i.ytimg.com/vi/rz1B4B2yBZY/mqdefault.jpg",
-        "viewCount": 90862003,
-        "gain": 10484071,
+        "viewCount": 90937349,
+        "gain": 9618922,
         "publishedAtText": "2026.10.15"
       },
       {
@@ -2143,8 +2153,8 @@
         "channelTitle": "BABYMONSTER",
         "publishedAt": "2026-10-23T04:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/oC6brLXQe4I/mqdefault.jpg",
-        "viewCount": 129440181,
-        "gain": 9480010,
+        "viewCount": 129610604,
+        "gain": 9238505,
         "publishedAtText": "2026.10.23"
       },
       {
@@ -2153,8 +2163,8 @@
         "channelTitle": "RESCENE - Topic",
         "publishedAt": "2026-11-03T09:05:03Z",
         "thumbnail": "https://i.ytimg.com/vi/rodFpxo7wkE/mqdefault.jpg",
-        "viewCount": 17030429,
-        "gain": 8930398,
+        "viewCount": 17162815,
+        "gain": 8598927,
         "publishedAtText": "2026.11.03"
       },
       {
@@ -2163,19 +2173,9 @@
         "channelTitle": "MovieGasm‍․com",
         "publishedAt": "2026-10-24T21:55:04Z",
         "thumbnail": "https://i.ytimg.com/vi/7bU4ojt7WGU/mqdefault.jpg",
-        "viewCount": 18752456,
-        "gain": 8183618,
+        "viewCount": 18970426,
+        "gain": 8149490,
         "publishedAtText": "2026.10.25"
-      },
-      {
-        "videoId": "SGovymtCzvA",
-        "title": "ATEEZ(에이티즈) - 'UP' Official MV",
-        "channelTitle": "KQ ENTERTAINMENT",
-        "publishedAt": "2026-11-13T05:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/SGovymtCzvA/mqdefault.jpg",
-        "viewCount": 37974500,
-        "gain": 7659498,
-        "publishedAtText": "2026.11.13"
       },
       {
         "videoId": "rsNhWkC4neE",
@@ -2183,8 +2183,8 @@
         "channelTitle": "STARSHIP",
         "publishedAt": "2026-10-19T09:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/rsNhWkC4neE/mqdefault.jpg",
-        "viewCount": 34202539,
-        "gain": 6807938,
+        "viewCount": 34381361,
+        "gain": 6751730,
         "publishedAtText": "2026.10.19"
       },
       {
@@ -2193,8 +2193,8 @@
         "channelTitle": "STONE MUSIC",
         "publishedAt": "2026-10-13T09:00:16Z",
         "thumbnail": "https://i.ytimg.com/vi/KGK2KZOFAPE/mqdefault.jpg",
-        "viewCount": 24506379,
-        "gain": 6789614,
+        "viewCount": 24728730,
+        "gain": 6614791,
         "publishedAtText": "2026.10.13"
       },
       {
@@ -2203,8 +2203,8 @@
         "channelTitle": "SOYEON - Topic",
         "publishedAt": "2026-09-07T09:04:51Z",
         "thumbnail": "https://i.ytimg.com/vi/nxdxwZztGj0/mqdefault.jpg",
-        "viewCount": 33083373,
-        "gain": 6562443,
+        "viewCount": 33179189,
+        "gain": 6364299,
         "publishedAtText": "2026.09.07"
       },
       {
@@ -2213,9 +2213,19 @@
         "channelTitle": "JISOO",
         "publishedAt": "2026-11-05T12:00:20Z",
         "thumbnail": "https://i.ytimg.com/vi/dND8ysuZqlA/mqdefault.jpg",
-        "viewCount": 15832148,
-        "gain": 6437692,
+        "viewCount": 15944481,
+        "gain": 6280187,
         "publishedAtText": "2026.11.05"
+      },
+      {
+        "videoId": "SGovymtCzvA",
+        "title": "ATEEZ(에이티즈) - 'UP' Official MV",
+        "channelTitle": "KQ ENTERTAINMENT",
+        "publishedAt": "2026-11-13T05:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/SGovymtCzvA/mqdefault.jpg",
+        "viewCount": 38041076,
+        "gain": 5879452,
+        "publishedAtText": "2026.11.13"
       },
       {
         "videoId": "dE_Ro8Sac2M",
@@ -2223,8 +2233,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-11-13T14:57:11Z",
         "thumbnail": "https://i.ytimg.com/vi/dE_Ro8Sac2M/mqdefault.jpg",
-        "viewCount": 26224425,
-        "gain": 6120179,
+        "viewCount": 26279026,
+        "gain": 5240342,
         "publishedAtText": "2026.11.13"
       },
       {
@@ -2233,19 +2243,9 @@
         "channelTitle": "ILLIT",
         "publishedAt": "2026-10-22T09:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/6ruo4VVRjvo/mqdefault.jpg",
-        "viewCount": 14235858,
-        "gain": 5141190,
+        "viewCount": 14360126,
+        "gain": 5075814,
         "publishedAtText": "2026.10.22"
-      },
-      {
-        "videoId": "wG7pnZttup8",
-        "title": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
-        "channelTitle": "SMTOWN",
-        "publishedAt": "2026-11-09T09:00:20Z",
-        "thumbnail": "https://i.ytimg.com/vi/wG7pnZttup8/mqdefault.jpg",
-        "viewCount": 28884189,
-        "gain": 4973099,
-        "publishedAtText": "2026.11.09"
       },
       {
         "videoId": "Cu6JU-kNmOU",
@@ -2253,8 +2253,8 @@
         "channelTitle": "MORE VISION",
         "publishedAt": "2026-10-21T09:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/Cu6JU-kNmOU/mqdefault.jpg",
-        "viewCount": 18320585,
-        "gain": 4850244,
+        "viewCount": 18394336,
+        "gain": 4446159,
         "publishedAtText": "2026.10.21"
       },
       {
@@ -2263,8 +2263,8 @@
         "channelTitle": "RESCENE",
         "publishedAt": "2026-11-03T09:00:00Z",
         "thumbnail": "https://i.ytimg.com/vi/pey3E47eSc8/mqdefault.jpg",
-        "viewCount": 34478040,
-        "gain": 4224738,
+        "viewCount": 34529311,
+        "gain": 4041769,
         "publishedAtText": "2026.11.03"
       },
       {
@@ -2273,19 +2273,9 @@
         "channelTitle": "Crush",
         "publishedAt": "2026-11-11T12:26:46Z",
         "thumbnail": "https://i.ytimg.com/vi/v_71o1VU28o/mqdefault.jpg",
-        "viewCount": 8822427,
-        "gain": 4188853,
+        "viewCount": 8857089,
+        "gain": 3774586,
         "publishedAtText": "2026.11.11"
-      },
-      {
-        "videoId": "pe-rk1ekb4w",
-        "title": "CHAERYEONG “Lovesick” M/V",
-        "channelTitle": "JYP Entertainment",
-        "publishedAt": "2026-11-09T08:58:07Z",
-        "thumbnail": "https://i.ytimg.com/vi/pe-rk1ekb4w/mqdefault.jpg",
-        "viewCount": 12812475,
-        "gain": 3974945,
-        "publishedAtText": "2026.11.09"
       },
       {
         "videoId": "7mDDM0eBWR0",
@@ -2293,19 +2283,19 @@
         "channelTitle": "i-dle (아이들)",
         "publishedAt": "2026-09-07T09:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/7mDDM0eBWR0/mqdefault.jpg",
-        "viewCount": 32923265,
-        "gain": 3717183,
+        "viewCount": 32983586,
+        "gain": 3618420,
         "publishedAtText": "2026.09.07"
       },
       {
-        "videoId": "IHIt9S2DWcQ",
-        "title": "Dear my crazy soulmate",
-        "channelTitle": "IU - Topic",
-        "publishedAt": "2026-09-10T09:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/IHIt9S2DWcQ/mqdefault.jpg",
-        "viewCount": 19069617,
-        "gain": 2881727,
-        "publishedAtText": "2026.09.10"
+        "videoId": "pe-rk1ekb4w",
+        "title": "CHAERYEONG “Lovesick” M/V",
+        "channelTitle": "JYP Entertainment",
+        "publishedAt": "2026-11-09T08:58:07Z",
+        "thumbnail": "https://i.ytimg.com/vi/pe-rk1ekb4w/mqdefault.jpg",
+        "viewCount": 12859118,
+        "gain": 3015546,
+        "publishedAtText": "2026.11.09"
       },
       {
         "videoId": "eJXL4-4m5nY",
@@ -2313,9 +2303,19 @@
         "channelTitle": "BANGTANTV",
         "publishedAt": "2026-09-25T15:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/eJXL4-4m5nY/mqdefault.jpg",
-        "viewCount": 16628811,
-        "gain": 2862052,
+        "viewCount": 16699477,
+        "gain": 2831680,
         "publishedAtText": "2026.09.26"
+      },
+      {
+        "videoId": "IHIt9S2DWcQ",
+        "title": "Dear my crazy soulmate",
+        "channelTitle": "IU - Topic",
+        "publishedAt": "2026-09-10T09:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/IHIt9S2DWcQ/mqdefault.jpg",
+        "viewCount": 19121597,
+        "gain": 2820634,
+        "publishedAtText": "2026.09.10"
       },
       {
         "videoId": "W-D8GSXg1W8",
@@ -2323,9 +2323,19 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-08-31T13:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/W-D8GSXg1W8/mqdefault.jpg",
-        "viewCount": 12273552,
-        "gain": 2658739,
+        "viewCount": 12331622,
+        "gain": 2615033,
         "publishedAtText": "2026.08.31"
+      },
+      {
+        "videoId": "wG7pnZttup8",
+        "title": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
+        "channelTitle": "SMTOWN",
+        "publishedAt": "2026-11-09T09:00:20Z",
+        "thumbnail": "https://i.ytimg.com/vi/wG7pnZttup8/mqdefault.jpg",
+        "viewCount": 28908527,
+        "gain": 2614479,
+        "publishedAtText": "2026.11.09"
       },
       {
         "videoId": "g-ENGtJe6Ag",
@@ -2333,8 +2343,8 @@
         "channelTitle": "아우성",
         "publishedAt": "2026-09-25T06:47:48Z",
         "thumbnail": "https://i.ytimg.com/vi/g-ENGtJe6Ag/mqdefault.jpg",
-        "viewCount": 12677863,
-        "gain": 2535466,
+        "viewCount": 12679907,
+        "gain": 2399723,
         "publishedAtText": "2026.09.25"
       },
       {
@@ -2343,8 +2353,8 @@
         "channelTitle": "Stay Wild Reacts",
         "publishedAt": "2026-08-28T14:00:30Z",
         "thumbnail": "https://i.ytimg.com/vi/fmanzOmbzI4/mqdefault.jpg",
-        "viewCount": 11054293,
-        "gain": 2326841,
+        "viewCount": 11112627,
+        "gain": 2348458,
         "publishedAtText": "2026.08.28"
       },
       {
@@ -2353,39 +2363,9 @@
         "channelTitle": "League of Legends",
         "publishedAt": "2026-10-09T00:55:10Z",
         "thumbnail": "https://i.ytimg.com/vi/mlFxxNsExJc/mqdefault.jpg",
-        "viewCount": 48812717,
-        "gain": 2292823,
+        "viewCount": 48840937,
+        "gain": 2166100,
         "publishedAtText": "2026.10.09"
-      },
-      {
-        "videoId": "u_hpZueWI9g",
-        "title": "TREASURE - ‘SHOCK’ M/V",
-        "channelTitle": "TREASURE (트레저)",
-        "publishedAt": "2026-11-02T09:10:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/u_hpZueWI9g/mqdefault.jpg",
-        "viewCount": 113769254,
-        "gain": 2252777,
-        "publishedAtText": "2026.11.02"
-      },
-      {
-        "videoId": "UfNu7pcR0e8",
-        "title": "Avengers: Doomsday | In Theaters December 18",
-        "channelTitle": "Marvel Entertainment",
-        "publishedAt": "2026-10-25T00:00:00Z",
-        "thumbnail": "https://i.ytimg.com/vi/UfNu7pcR0e8/mqdefault.jpg",
-        "viewCount": 22741217,
-        "gain": 2116171,
-        "publishedAtText": "2026.10.25"
-      },
-      {
-        "videoId": "sf02ugzPFE4",
-        "title": "JISOO - CLICK (Official MV)",
-        "channelTitle": "JISOO",
-        "publishedAt": "2026-09-04T04:00:06Z",
-        "thumbnail": "https://i.ytimg.com/vi/sf02ugzPFE4/mqdefault.jpg",
-        "viewCount": 59577943,
-        "gain": 2006834,
-        "publishedAtText": "2026.09.04"
       },
       {
         "videoId": "3gkSzjp-aoY",
@@ -2393,9 +2373,29 @@
         "channelTitle": "Mili",
         "publishedAt": "2026-10-04T11:00:07Z",
         "thumbnail": "https://i.ytimg.com/vi/3gkSzjp-aoY/mqdefault.jpg",
-        "viewCount": 9366684,
-        "gain": 2001625,
+        "viewCount": 9404928,
+        "gain": 1950584,
         "publishedAtText": "2026.10.04"
+      },
+      {
+        "videoId": "sf02ugzPFE4",
+        "title": "JISOO - CLICK (Official MV)",
+        "channelTitle": "JISOO",
+        "publishedAt": "2026-09-04T04:00:06Z",
+        "thumbnail": "https://i.ytimg.com/vi/sf02ugzPFE4/mqdefault.jpg",
+        "viewCount": 59611806,
+        "gain": 1945406,
+        "publishedAtText": "2026.09.04"
+      },
+      {
+        "videoId": "UfNu7pcR0e8",
+        "title": "Avengers: Doomsday | In Theaters December 18",
+        "channelTitle": "Marvel Entertainment",
+        "publishedAt": "2026-10-25T00:00:00Z",
+        "thumbnail": "https://i.ytimg.com/vi/UfNu7pcR0e8/mqdefault.jpg",
+        "viewCount": 22759844,
+        "gain": 1936404,
+        "publishedAtText": "2026.10.25"
       },
       {
         "videoId": "qxxOgqxosds",
@@ -2403,8 +2403,8 @@
         "channelTitle": "Girls' Generation-HRS - Topic",
         "publishedAt": "2026-08-31T09:03:28Z",
         "thumbnail": "https://i.ytimg.com/vi/qxxOgqxosds/mqdefault.jpg",
-        "viewCount": 13803433,
-        "gain": 1873593,
+        "viewCount": 13834746,
+        "gain": 1828987,
         "publishedAtText": "2026.08.31"
       },
       {
@@ -2413,29 +2413,19 @@
         "channelTitle": "BIG Naughty - Topic",
         "publishedAt": "2026-08-31T09:02:12Z",
         "thumbnail": "https://i.ytimg.com/vi/EIc13cn7tWo/mqdefault.jpg",
-        "viewCount": 11816734,
-        "gain": 1831508,
+        "viewCount": 11848601,
+        "gain": 1785820,
         "publishedAtText": "2026.08.31"
       },
       {
-        "videoId": "SJVmeJaS44s",
-        "title": "Harry Potter and the Philosopher's Stone | Official Teaser Trailer | HBO Max",
-        "channelTitle": "Harry Potter",
-        "publishedAt": "2026-09-02T15:00:03Z",
-        "thumbnail": "https://i.ytimg.com/vi/SJVmeJaS44s/mqdefault.jpg",
-        "viewCount": 14056493,
-        "gain": 1687396,
-        "publishedAtText": "2026.09.03"
-      },
-      {
-        "videoId": "fjlgz-JdthU",
-        "title": "बहन के ससुराल में भाई 😜🤪 Comedy Shorts #viral #shorts #trending #comedy #youtubeshorts",
-        "channelTitle": "Keshav Shashi Vlogs",
-        "publishedAt": "2026-10-01T09:46:21Z",
-        "thumbnail": "https://i.ytimg.com/vi/fjlgz-JdthU/mqdefault.jpg",
-        "viewCount": 24155763,
-        "gain": 1683500,
-        "publishedAtText": "2026.10.01"
+        "videoId": "u_hpZueWI9g",
+        "title": "TREASURE - ‘SHOCK’ M/V",
+        "channelTitle": "TREASURE (트레저)",
+        "publishedAt": "2026-11-02T09:10:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/u_hpZueWI9g/mqdefault.jpg",
+        "viewCount": 113792953,
+        "gain": 1769805,
+        "publishedAtText": "2026.11.02"
       },
       {
         "videoId": "Y1Lah0BM0KQ",
@@ -2443,9 +2433,29 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-09-10T14:58:07Z",
         "thumbnail": "https://i.ytimg.com/vi/Y1Lah0BM0KQ/mqdefault.jpg",
-        "viewCount": 19989931,
-        "gain": 1655077,
+        "viewCount": 20024259,
+        "gain": 1623290,
         "publishedAtText": "2026.09.10"
+      },
+      {
+        "videoId": "fjlgz-JdthU",
+        "title": "बहन के ससुराल में भाई 😜🤪 Comedy Shorts #viral #shorts #trending #comedy #youtubeshorts",
+        "channelTitle": "Keshav Shashi Vlogs",
+        "publishedAt": "2026-10-01T09:46:21Z",
+        "thumbnail": "https://i.ytimg.com/vi/fjlgz-JdthU/mqdefault.jpg",
+        "viewCount": 24179877,
+        "gain": 1617935,
+        "publishedAtText": "2026.10.01"
+      },
+      {
+        "videoId": "SJVmeJaS44s",
+        "title": "Harry Potter and the Philosopher's Stone | Official Teaser Trailer | HBO Max",
+        "channelTitle": "Harry Potter",
+        "publishedAt": "2026-09-02T15:00:03Z",
+        "thumbnail": "https://i.ytimg.com/vi/SJVmeJaS44s/mqdefault.jpg",
+        "viewCount": 14077443,
+        "gain": 1616170,
+        "publishedAtText": "2026.09.03"
       },
       {
         "videoId": "javQvZ0ADx0",
@@ -2453,19 +2463,9 @@
         "channelTitle": "skibidi",
         "publishedAt": "2026-10-09T14:00:08Z",
         "thumbnail": "https://i.ytimg.com/vi/javQvZ0ADx0/mqdefault.jpg",
-        "viewCount": 13350695,
-        "gain": 1616803,
+        "viewCount": 13372006,
+        "gain": 1595834,
         "publishedAtText": "2026.10.09"
-      },
-      {
-        "videoId": "x8jAY2CoOBg",
-        "title": "If The Sun Burns Out Tonight ft. Grabbitz, Oli Sykes, Courtney LaPlante // VALORANT Champions 2026",
-        "channelTitle": "VALORANT",
-        "publishedAt": "2026-09-16T12:35:26Z",
-        "thumbnail": "https://i.ytimg.com/vi/x8jAY2CoOBg/mqdefault.jpg",
-        "viewCount": 16462655,
-        "gain": 1580422,
-        "publishedAtText": "2026.09.16"
       },
       {
         "videoId": "Lufa9QAFFeY",
@@ -2473,9 +2473,19 @@
         "channelTitle": "ROSÉ",
         "publishedAt": "2026-09-17T23:00:06Z",
         "thumbnail": "https://i.ytimg.com/vi/Lufa9QAFFeY/mqdefault.jpg",
-        "viewCount": 58389186,
-        "gain": 1576550,
+        "viewCount": 58419602,
+        "gain": 1540804,
         "publishedAtText": "2026.09.18"
+      },
+      {
+        "videoId": "x8jAY2CoOBg",
+        "title": "If The Sun Burns Out Tonight ft. Grabbitz, Oli Sykes, Courtney LaPlante // VALORANT Champions 2026",
+        "channelTitle": "VALORANT",
+        "publishedAt": "2026-09-16T12:35:26Z",
+        "thumbnail": "https://i.ytimg.com/vi/x8jAY2CoOBg/mqdefault.jpg",
+        "viewCount": 16490946,
+        "gain": 1532165,
+        "publishedAtText": "2026.09.16"
       },
       {
         "videoId": "2rhLKnWCo6Y",
@@ -2483,8 +2493,8 @@
         "channelTitle": "Eve",
         "publishedAt": "2026-10-02T10:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/2rhLKnWCo6Y/mqdefault.jpg",
-        "viewCount": 8455877,
-        "gain": 1415547,
+        "viewCount": 8484079,
+        "gain": 1391533,
         "publishedAtText": "2026.10.02"
       },
       {
@@ -2493,8 +2503,8 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-10-19T09:00:04Z",
         "thumbnail": "https://i.ytimg.com/vi/roHWN9fL2SM/mqdefault.jpg",
-        "viewCount": 28502049,
-        "gain": 1370767,
+        "viewCount": 28540004,
+        "gain": 1357404,
         "publishedAtText": "2026.10.19"
       },
       {
@@ -2503,8 +2513,8 @@
         "channelTitle": "KATSEYEVEVO",
         "publishedAt": "2026-09-27T06:57:47Z",
         "thumbnail": "https://i.ytimg.com/vi/uwfa-gyubSg/mqdefault.jpg",
-        "viewCount": 14100134,
-        "gain": 1363698,
+        "viewCount": 14142946,
+        "gain": 1350767,
         "publishedAtText": "2026.09.27"
       },
       {
@@ -2513,19 +2523,9 @@
         "channelTitle": "THEBLACKLABEL",
         "publishedAt": "2026-09-28T09:00:08Z",
         "thumbnail": "https://i.ytimg.com/vi/lQ-w9M447w0/mqdefault.jpg",
-        "viewCount": 18079649,
-        "gain": 1281707,
+        "viewCount": 18099050,
+        "gain": 1245868,
         "publishedAtText": "2026.09.28"
-      },
-      {
-        "videoId": "8aKR2Ho--5k",
-        "title": "MEOVV(미야오) - ‘GO HARD’ M/V",
-        "channelTitle": "THEBLACKLABEL",
-        "publishedAt": "2026-10-12T08:59:59Z",
-        "thumbnail": "https://i.ytimg.com/vi/8aKR2Ho--5k/mqdefault.jpg",
-        "viewCount": 31829648,
-        "gain": 1223970,
-        "publishedAtText": "2026.10.12"
       },
       {
         "videoId": "nKIHsEACPbg",
@@ -2533,8 +2533,8 @@
         "channelTitle": "와글와글",
         "publishedAt": "2026-11-10T08:33:20Z",
         "thumbnail": "https://i.ytimg.com/vi/nKIHsEACPbg/mqdefault.jpg",
-        "viewCount": 7922434,
-        "gain": 1175701,
+        "viewCount": 7931270,
+        "gain": 1096693,
         "publishedAtText": "2026.11.10"
       },
       {
@@ -2543,8 +2543,8 @@
         "channelTitle": "Fujii Kaze",
         "publishedAt": "2026-09-17T11:00:32Z",
         "thumbnail": "https://i.ytimg.com/vi/s4UW__ysPEM/mqdefault.jpg",
-        "viewCount": 8445296,
-        "gain": 1042363,
+        "viewCount": 8462753,
+        "gain": 1020653,
         "publishedAtText": "2026.09.17"
       },
       {
@@ -2553,8 +2553,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-09-07T08:59:06Z",
         "thumbnail": "https://i.ytimg.com/vi/iNMvUYjaieA/mqdefault.jpg",
-        "viewCount": 16240068,
-        "gain": 1036006,
+        "viewCount": 16262314,
+        "gain": 1017716,
         "publishedAtText": "2026.09.07"
       },
       {
@@ -2563,8 +2563,8 @@
         "channelTitle": "D.O. - Topic",
         "publishedAt": "2026-09-08T09:02:15Z",
         "thumbnail": "https://i.ytimg.com/vi/svHUxtHIljw/mqdefault.jpg",
-        "viewCount": 8387767,
-        "gain": 1031311,
+        "viewCount": 8404729,
+        "gain": 1003446,
         "publishedAtText": "2026.09.08"
       },
       {
@@ -2573,19 +2573,19 @@
         "channelTitle": "이지금 [IU Official]",
         "publishedAt": "2026-09-23T09:00:38Z",
         "thumbnail": "https://i.ytimg.com/vi/3RwRrxiG5j4/mqdefault.jpg",
-        "viewCount": 12549832,
-        "gain": 1004350,
+        "viewCount": 12568719,
+        "gain": 982534,
         "publishedAtText": "2026.09.23"
       },
       {
-        "videoId": "t6ySEQzL1yE",
-        "title": "Gus's Origin Story! (Brawl Stars Animation)",
-        "channelTitle": "Brawl Stars",
-        "publishedAt": "2026-11-02T08:00:26Z",
-        "thumbnail": "https://i.ytimg.com/vi/t6ySEQzL1yE/mqdefault.jpg",
-        "viewCount": 12200070,
-        "gain": 949595,
-        "publishedAtText": "2026.11.02"
+        "videoId": "8aKR2Ho--5k",
+        "title": "MEOVV(미야오) - ‘GO HARD’ M/V",
+        "channelTitle": "THEBLACKLABEL",
+        "publishedAt": "2026-10-12T08:59:59Z",
+        "thumbnail": "https://i.ytimg.com/vi/8aKR2Ho--5k/mqdefault.jpg",
+        "viewCount": 31846615,
+        "gain": 967063,
+        "publishedAtText": "2026.10.12"
       },
       {
         "videoId": "RgkoXU4BlOE",
@@ -2593,9 +2593,19 @@
         "channelTitle": "SMTOWN",
         "publishedAt": "2026-10-25T15:00:04Z",
         "thumbnail": "https://i.ytimg.com/vi/RgkoXU4BlOE/mqdefault.jpg",
-        "viewCount": 15816924,
-        "gain": 943822,
+        "viewCount": 15828794,
+        "gain": 899015,
         "publishedAtText": "2026.10.26"
+      },
+      {
+        "videoId": "t6ySEQzL1yE",
+        "title": "Gus's Origin Story! (Brawl Stars Animation)",
+        "channelTitle": "Brawl Stars",
+        "publishedAt": "2026-11-02T08:00:26Z",
+        "thumbnail": "https://i.ytimg.com/vi/t6ySEQzL1yE/mqdefault.jpg",
+        "viewCount": 12213078,
+        "gain": 898758,
+        "publishedAtText": "2026.11.02"
       },
       {
         "videoId": "jLCo8597v_g",
@@ -2603,8 +2613,8 @@
         "channelTitle": "JISOO - Topic",
         "publishedAt": "2026-09-04T04:03:29Z",
         "thumbnail": "https://i.ytimg.com/vi/jLCo8597v_g/mqdefault.jpg",
-        "viewCount": 8660412,
-        "gain": 876359,
+        "viewCount": 8676973,
+        "gain": 851656,
         "publishedAtText": "2026.09.04"
       },
       {
@@ -2613,8 +2623,8 @@
         "channelTitle": "모든정보통",
         "publishedAt": "2026-09-29T00:32:29Z",
         "thumbnail": "https://i.ytimg.com/vi/lwv20vuXawY/mqdefault.jpg",
-        "viewCount": 9285547,
-        "gain": 835052,
+        "viewCount": 9290365,
+        "gain": 778721,
         "publishedAtText": "2026.09.29"
       },
       {
@@ -2623,8 +2633,8 @@
         "channelTitle": "SMTOWN",
         "publishedAt": "2026-08-31T09:00:11Z",
         "thumbnail": "https://i.ytimg.com/vi/oAwzFFEYm38/mqdefault.jpg",
-        "viewCount": 17443674,
-        "gain": 799072,
+        "viewCount": 17457831,
+        "gain": 778072,
         "publishedAtText": "2026.08.31"
       },
       {
@@ -2633,8 +2643,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-11-02T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/3MPUCncZBR0/mqdefault.jpg",
-        "viewCount": 19143086,
-        "gain": 756519,
+        "viewCount": 19159356,
+        "gain": 724917,
         "publishedAtText": "2026.11.02"
       },
       {
@@ -2643,8 +2653,18 @@
         "channelTitle": "SMTOWN",
         "publishedAt": "2026-10-12T09:00:13Z",
         "thumbnail": "https://i.ytimg.com/vi/xIlFjHHUfI0/mqdefault.jpg",
-        "viewCount": 25751671,
-        "gain": 673606,
+        "viewCount": 25765008,
+        "gain": 659612,
+        "publishedAtText": "2026.10.12"
+      },
+      {
+        "videoId": "fm5q4k1uYrM",
+        "title": "Two bestie in class| #youtubeshorts #funny #comedy #bestie #shorts #fdccompany",
+        "channelTitle": "Fdc company",
+        "publishedAt": "2026-10-12T05:46:58Z",
+        "thumbnail": "https://i.ytimg.com/vi/fm5q4k1uYrM/mqdefault.jpg",
+        "viewCount": 8565876,
+        "gain": 646536,
         "publishedAtText": "2026.10.12"
       },
       {
@@ -2653,19 +2673,9 @@
         "channelTitle": "J97",
         "publishedAt": "2026-08-29T13:30:06Z",
         "thumbnail": "https://i.ytimg.com/vi/FNbT75NoaAI/mqdefault.jpg",
-        "viewCount": 8904000,
-        "gain": 653570,
+        "viewCount": 8917104,
+        "gain": 644985,
         "publishedAtText": "2026.08.29"
-      },
-      {
-        "videoId": "fm5q4k1uYrM",
-        "title": "Two bestie in class| #youtubeshorts #funny #comedy #bestie #shorts #fdccompany",
-        "channelTitle": "Fdc company",
-        "publishedAt": "2026-10-12T05:46:58Z",
-        "thumbnail": "https://i.ytimg.com/vi/fm5q4k1uYrM/mqdefault.jpg",
-        "viewCount": 8551265,
-        "gain": 635853,
-        "publishedAtText": "2026.10.12"
       },
       {
         "videoId": "RdUV9Ms5GM4",
@@ -2673,8 +2683,8 @@
         "channelTitle": "이지금 [IU Official]",
         "publishedAt": "2026-09-10T09:00:38Z",
         "thumbnail": "https://i.ytimg.com/vi/RdUV9Ms5GM4/mqdefault.jpg",
-        "viewCount": 62236890,
-        "gain": 569232,
+        "viewCount": 62248337,
+        "gain": 558863,
         "publishedAtText": "2026.09.10"
       },
       {
@@ -2683,8 +2693,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-09-08T08:59:59Z",
         "thumbnail": "https://i.ytimg.com/vi/F-NcvXY8_vU/mqdefault.jpg",
-        "viewCount": 24271085,
-        "gain": 539902,
+        "viewCount": 24279960,
+        "gain": 530384,
         "publishedAtText": "2026.09.08"
       },
       {
@@ -2693,8 +2703,8 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-10-19T08:58:08Z",
         "thumbnail": "https://i.ytimg.com/vi/hdwGWGSfABA/mqdefault.jpg",
-        "viewCount": 15701036,
-        "gain": 526559,
+        "viewCount": 15710781,
+        "gain": 513209,
         "publishedAtText": "2026.10.19"
       },
       {
@@ -2703,8 +2713,8 @@
         "channelTitle": "PLAVE 플레이브",
         "publishedAt": "2026-10-12T09:00:08Z",
         "thumbnail": "https://i.ytimg.com/vi/TBmE7m0yEwY/mqdefault.jpg",
-        "viewCount": 17463555,
-        "gain": 422483,
+        "viewCount": 17468967,
+        "gain": 406129,
         "publishedAtText": "2026.10.12"
       },
       {
@@ -2713,8 +2723,8 @@
         "channelTitle": "THEBLACKLABEL",
         "publishedAt": "2026-09-24T09:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/KQM9hYlMXsI/mqdefault.jpg",
-        "viewCount": 8870568,
-        "gain": 405205,
+        "viewCount": 8878059,
+        "gain": 396017,
         "publishedAtText": "2026.09.24"
       },
       {
@@ -2723,19 +2733,9 @@
         "channelTitle": "HYBE LABELS",
         "publishedAt": "2026-09-28T08:59:06Z",
         "thumbnail": "https://i.ytimg.com/vi/WI4__7z_dJw/mqdefault.jpg",
-        "viewCount": 12510078,
-        "gain": 381308,
+        "viewCount": 12518047,
+        "gain": 372338,
         "publishedAtText": "2026.09.28"
-      },
-      {
-        "videoId": "WsGPoUAVQ8Q",
-        "title": "KEYVITUP(키빗업) 'NAGARI' MV",
-        "channelTitle": "KEYVITUP",
-        "publishedAt": "2026-11-09T09:00:10Z",
-        "thumbnail": "https://i.ytimg.com/vi/WsGPoUAVQ8Q/mqdefault.jpg",
-        "viewCount": 7625437,
-        "gain": 380124,
-        "publishedAtText": "2026.11.09"
       },
       {
         "videoId": "nP1xjFX86Po",
@@ -2743,19 +2743,9 @@
         "channelTitle": "이지금 [IU Official]",
         "publishedAt": "2026-09-15T14:59:06Z",
         "thumbnail": "https://i.ytimg.com/vi/nP1xjFX86Po/mqdefault.jpg",
-        "viewCount": 100626182,
-        "gain": 373321,
+        "viewCount": 100635496,
+        "gain": 366901,
         "publishedAtText": "2026.09.15"
-      },
-      {
-        "videoId": "MbTOws2vn3k",
-        "title": "Meet Vince and his family! (Brawl Stars Animation)",
-        "channelTitle": "Brawl Stars",
-        "publishedAt": "2026-10-19T07:59:54Z",
-        "thumbnail": "https://i.ytimg.com/vi/MbTOws2vn3k/mqdefault.jpg",
-        "viewCount": 9235043,
-        "gain": 336703,
-        "publishedAtText": "2026.10.19"
       },
       {
         "videoId": "10_1vuZAeP0",
@@ -2763,9 +2753,19 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-10-12T09:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/10_1vuZAeP0/mqdefault.jpg",
-        "viewCount": 10450944,
-        "gain": 332210,
+        "viewCount": 10458509,
+        "gain": 325771,
         "publishedAtText": "2026.10.12"
+      },
+      {
+        "videoId": "MbTOws2vn3k",
+        "title": "Meet Vince and his family! (Brawl Stars Animation)",
+        "channelTitle": "Brawl Stars",
+        "publishedAt": "2026-10-19T07:59:54Z",
+        "thumbnail": "https://i.ytimg.com/vi/MbTOws2vn3k/mqdefault.jpg",
+        "viewCount": 9241309,
+        "gain": 325234,
+        "publishedAtText": "2026.10.19"
       },
       {
         "videoId": "1Qx6ktR3CEk",
@@ -2773,9 +2773,19 @@
         "channelTitle": "THEBLACKLABEL",
         "publishedAt": "2026-09-21T09:00:00Z",
         "thumbnail": "https://i.ytimg.com/vi/1Qx6ktR3CEk/mqdefault.jpg",
-        "viewCount": 13733943,
-        "gain": 321726,
+        "viewCount": 13740185,
+        "gain": 314104,
         "publishedAtText": "2026.09.21"
+      },
+      {
+        "videoId": "WsGPoUAVQ8Q",
+        "title": "KEYVITUP(키빗업) 'NAGARI' MV",
+        "channelTitle": "KEYVITUP",
+        "publishedAt": "2026-11-09T09:00:10Z",
+        "thumbnail": "https://i.ytimg.com/vi/WsGPoUAVQ8Q/mqdefault.jpg",
+        "viewCount": 7626918,
+        "gain": 309892,
+        "publishedAtText": "2026.11.09"
       },
       {
         "videoId": "PfSHrPMW4UU",
@@ -2783,8 +2793,8 @@
         "channelTitle": "Brawl Stars",
         "publishedAt": "2026-10-31T16:00:07Z",
         "thumbnail": "https://i.ytimg.com/vi/PfSHrPMW4UU/mqdefault.jpg",
-        "viewCount": 8514489,
-        "gain": 305916,
+        "viewCount": 8525314,
+        "gain": 302749,
         "publishedAtText": "2026.11.01"
       },
       {
@@ -2793,8 +2803,8 @@
         "channelTitle": "이지금 [IU Official]",
         "publishedAt": "2026-09-17T09:00:13Z",
         "thumbnail": "https://i.ytimg.com/vi/ezRoEK2ttw0/mqdefault.jpg",
-        "viewCount": 10743033,
-        "gain": 220856,
+        "viewCount": 10748151,
+        "gain": 217296,
         "publishedAtText": "2026.09.17"
       },
       {
@@ -2803,8 +2813,8 @@
         "channelTitle": "Brawl Stars",
         "publishedAt": "2026-10-01T08:00:30Z",
         "thumbnail": "https://i.ytimg.com/vi/D-EgFgTJOgk/mqdefault.jpg",
-        "viewCount": 19678231,
-        "gain": 204812,
+        "viewCount": 19681143,
+        "gain": 199348,
         "publishedAtText": "2026.10.01"
       },
       {
@@ -2813,8 +2823,8 @@
         "channelTitle": "딩고 뮤직 / dingo music",
         "publishedAt": "2026-08-27T09:00:28Z",
         "thumbnail": "https://i.ytimg.com/vi/YTeFLKMnwjg/mqdefault.jpg",
-        "viewCount": 8096264,
-        "gain": 131178,
+        "viewCount": 8098966,
+        "gain": 129075,
         "publishedAtText": "2026.08.27"
       },
       {
@@ -2823,8 +2833,8 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-10-06T09:00:05Z",
         "thumbnail": "https://i.ytimg.com/vi/0aITySxhz9g/mqdefault.jpg",
-        "viewCount": 13237528,
-        "gain": 99273,
+        "viewCount": 13239589,
+        "gain": 96698,
         "publishedAtText": "2026.10.06"
       },
       {
@@ -2833,8 +2843,8 @@
         "channelTitle": "JYP Entertainment",
         "publishedAt": "2026-09-27T15:00:09Z",
         "thumbnail": "https://i.ytimg.com/vi/3bLurEgiD0c/mqdefault.jpg",
-        "viewCount": 14565845,
-        "gain": 87408,
+        "viewCount": 14567607,
+        "gain": 85459,
         "publishedAtText": "2026.09.28"
       },
       {
@@ -2843,8 +2853,8 @@
         "channelTitle": "올아워즈 ALL(H)OURS ",
         "publishedAt": "2026-09-10T09:00:12Z",
         "thumbnail": "https://i.ytimg.com/vi/UuoYKHIYq4Q/mqdefault.jpg",
-        "viewCount": 16896838,
-        "gain": 77661,
+        "viewCount": 16898113,
+        "gain": 77133,
         "publishedAtText": "2026.09.10"
       },
       {
@@ -2853,8 +2863,8 @@
         "channelTitle": "Nintendo 公式チャンネル",
         "publishedAt": "2026-09-09T15:25:38Z",
         "thumbnail": "https://i.ytimg.com/vi/avtRda5IgeY/mqdefault.jpg",
-        "viewCount": 9652976,
-        "gain": 44674,
+        "viewCount": 9653979,
+        "gain": 44228,
         "publishedAtText": "2026.09.10"
       },
       {
@@ -2863,8 +2873,8 @@
         "channelTitle": "SBS 뉴스",
         "publishedAt": "2026-08-23T00:00:01Z",
         "thumbnail": "https://i.ytimg.com/vi/gKKPgJYyFVA/mqdefault.jpg",
-        "viewCount": 8761754,
-        "gain": 21529,
+        "viewCount": 8762096,
+        "gain": 21300,
         "publishedAtText": "2026.08.23"
       },
       {
@@ -2873,8 +2883,8 @@
         "channelTitle": "SBS 뉴스",
         "publishedAt": "2026-09-20T06:00:33Z",
         "thumbnail": "https://i.ytimg.com/vi/Qur6sgmPApg/mqdefault.jpg",
-        "viewCount": 10792064,
-        "gain": 15938,
+        "viewCount": 10792383,
+        "gain": 14468,
         "publishedAtText": "2026.09.20"
       }
     ]
