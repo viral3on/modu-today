@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-17T11:43+09:00",
+"updated_at":"2026-12-17T17:45+09:00",
 "months":["202612","202611","202610"],
 "trades":[
 {"region_code":"11290","sido":"서울특별시","sigungu":"성북구","region":"서울특별시 성북구","apt":"래미안길음센터피스","dong":"길음동","jibun":"1288","area":"59.97","floor":"11","date":"2026-12-16","price_manwon":159000,"build_year":"2019","deal_type":"중개거래"},
@@ -2401,6 +2401,7 @@
 {"region_code":"31710","sido":"울산광역시","sigungu":"울주군","region":"울산광역시 울주군","apt":"반천현대","dong":"언양읍 반천리","jibun":"1023-51","area":"77.43","floor":"5","date":"2026-12-11","price_manwon":8950,"build_year":"1994","deal_type":"중개거래"},
 {"region_code":"52140","sido":"전북특별자치도","sigungu":"익산시","region":"전북특별자치도 익산시","apt":"우남샘물타운","dong":"영등동","jibun":"800","area":"59.985","floor":"5","date":"2026-12-11","price_manwon":8900,"build_year":"1997","deal_type":"중개거래"},
 {"region_code":"47113","sido":"경상북도","sigungu":"포항시 북구","region":"경상북도 포항시 북구","apt":"선우비취타운","dong":"장성동","jibun":"1366","area":"84.54","floor":"12","date":"2026-12-11","price_manwon":8900,"build_year":"1993","deal_type":"직거래"},
+{"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","apt":"송천","dong":"괴산읍 서부리","jibun":"256","area":"58.365","floor":"4","date":"2026-12-11","price_manwon":8700,"build_year":"1994","deal_type":"중개거래"},
 {"region_code":"31200","sido":"울산광역시","sigungu":"북구","region":"울산광역시 북구","apt":"삼창에이스파크","dong":"양정동","jibun":"533-1","area":"66.675","floor":"4","date":"2026-12-11","price_manwon":8600,"build_year":"1992","deal_type":"중개거래"},
 {"region_code":"52190","sido":"전북특별자치도","sigungu":"남원시","region":"전북특별자치도 남원시","apt":"왕정시영","dong":"왕정동","jibun":"18","area":"54.18","floor":"2","date":"2026-12-11","price_manwon":8500,"build_year":"1990","deal_type":"중개거래"},
 {"region_code":"52113","sido":"전북특별자치도","sigungu":"전주시 덕진구","region":"전북특별자치도 전주시 덕진구","apt":"대명궁궐","dong":"송천동2가","jibun":"530-3","area":"59.49","floor":"5","date":"2026-12-11","price_manwon":8500,"build_year":"1992","deal_type":"중개거래"},
@@ -10150,6 +10151,7 @@
 {"region_code":"51130","sido":"강원특별자치도","sigungu":"원주시","region":"강원특별자치도 원주시","apt":"원주롯데캐슬더퍼스트1차","dong":"지정면 가곡리","jibun":"1537","area":"84.9663","floor":"12","date":"2026-11-29","price_manwon":33000,"build_year":"2018","deal_type":"중개거래"},
 {"region_code":"47190","sido":"경상북도","sigungu":"구미시","region":"경상북도 구미시","apt":"쌍용예가더파크","dong":"산동읍 신당리","jibun":"1790","area":"84.9823","floor":"7","date":"2026-11-29","price_manwon":32800,"build_year":"2019","deal_type":"중개거래"},
 {"region_code":"27710","sido":"대구광역시","sigungu":"달성군","region":"대구광역시 달성군","apt":"다사세천한라비발디","dong":"다사읍 세천리","jibun":"1566-1","area":"84.96","floor":"31","date":"2026-11-29","price_manwon":32600,"build_year":"2016","deal_type":"중개거래"},
+{"region_code":"43114","sido":"충청북도","sigungu":"청주시 청원구","region":"충청북도 청주시 청원구","apt":"코아루","dong":"오창읍 각리","jibun":"645-1","area":"84.9696","floor":"7","date":"2026-11-29","price_manwon":32500,"build_year":"2006","deal_type":"직거래"},
 {"region_code":"41360","sido":"경기도","sigungu":"남양주시","region":"경기도 남양주시","apt":"장현주공","dong":"진접읍 장현리","jibun":"678-1","area":"84.9","floor":"12","date":"2026-11-29","price_manwon":32000,"build_year":"1998","deal_type":"중개거래"},
 {"region_code":"48250","sido":"경상남도","sigungu":"김해시","region":"경상남도 김해시","apt":"삼계한라비발디센텀시티","dong":"삼계동","jibun":"1549","area":"64.3971","floor":"18","date":"2026-11-29","price_manwon":32000,"build_year":"2021","deal_type":"중개거래"},
 {"region_code":"47170","sido":"경상북도","sigungu":"안동시","region":"경상북도 안동시","apt":"e-편한세상안동1단지","dong":"태화동","jibun":"922","area":"71.56","floor":"10","date":"2026-11-29","price_manwon":32000,"build_year":"2016","deal_type":"중개거래"},

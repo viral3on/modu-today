@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-17T11:43+09:00",
+"updated_at":"2026-12-17T17:45+09:00",
 "apartments":[
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"강릉오션시티아이파크"},
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"송정한신"},
@@ -23580,6 +23580,7 @@
 {"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","dong":"괴산읍 동부리","apt":"괴산지안스로가아파트"},
 {"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","dong":"괴산읍 동부리","apt":"신성건설미소지움괴산"},
 {"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","dong":"괴산읍 서부리","apt":"반석"},
+{"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","dong":"괴산읍 서부리","apt":"송천"},
 {"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","dong":"괴산읍 서부리","apt":"월드"},
 {"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","dong":"괴산읍 서부리","apt":"태광아파트"},
 {"region_code":"43760","sido":"충청북도","sigungu":"괴산군","region":"충청북도 괴산군","dong":"불정면 목도리","apt":"목도"},
