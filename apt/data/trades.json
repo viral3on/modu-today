@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-19T10:38+09:00",
+"updated_at":"2026-12-19T17:13+09:00",
 "months":["202612","202611","202610"],
 "trades":[
 {"region_code":"26500","sido":"부산광역시","sigungu":"수영구","region":"부산광역시 수영구","apt":"삼익비치","dong":"남천동","jibun":"148-4","area":"84.83","floor":"3","date":"2026-12-18","price_manwon":104500,"build_year":"1979","deal_type":"중개거래"},
@@ -789,6 +789,7 @@
 {"region_code":"26350","sido":"부산광역시","sigungu":"해운대구","region":"부산광역시 해운대구","apt":"센텀SD","dong":"반여동","jibun":"692-6","area":"82.094","floor":"3","date":"2026-12-16","price_manwon":16300,"build_year":"1993","deal_type":"중개거래"},
 {"region_code":"48220","sido":"경상남도","sigungu":"통영시","region":"경상남도 통영시","apt":"진우하이빌1차","dong":"무전동","jibun":"1034-7","area":"84.34","floor":"10","date":"2026-12-16","price_manwon":16200,"build_year":"2001","deal_type":"중개거래"},
 {"region_code":"48121","sido":"경상남도","sigungu":"창원시 의창구","region":"경상남도 창원시 의창구","apt":"휴먼빌2단지","dong":"북면 무동리","jibun":"122-1","area":"84.994","floor":"8","date":"2026-12-16","price_manwon":16000,"build_year":"2013","deal_type":"중개거래"},
+{"region_code":"44150","sido":"충청남도","sigungu":"공주시","region":"충청남도 공주시","apt":"주공4단지","dong":"신관동","jibun":"19","area":"59.99","floor":"18","date":"2026-12-16","price_manwon":16000,"build_year":"1998","deal_type":"중개거래"},
 {"region_code":"44270","sido":"충청남도","sigungu":"당진시","region":"충청남도 당진시","apt":"당진채운동양우내안애아파트","dong":"채운동","jibun":"1152","area":"59.9846","floor":"25","date":"2026-12-16","price_manwon":16000,"build_year":"2018","deal_type":"중개거래"},
 {"region_code":"31140","sido":"울산광역시","sigungu":"남구","region":"울산광역시 남구","apt":"달동주공1단지","dong":"달동","jibun":"118-3","area":"41.85","floor":"4","date":"2026-12-16","price_manwon":16000,"build_year":"1993","deal_type":"직거래"},
 {"region_code":"48123","sido":"경상남도","sigungu":"창원시 성산구","region":"경상남도 창원시 성산구","apt":"성원","dong":"상남동","jibun":"45-1","area":"49.98","floor":"9","date":"2026-12-16","price_manwon":15500,"build_year":"1994","deal_type":"중개거래"},
