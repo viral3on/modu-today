@@ -51,7 +51,7 @@
 | https://modu.today/lotto/1152/ | ③ | 제외 | draw outside maintained history hub |
 | https://modu.today/lotto/1153/ | ③ | 제외 | draw outside maintained history hub |
 | https://modu.today/lotto/1154/ | ③ | 제외 | draw outside maintained history hub |
-| https://modu.today/lotto/1155/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
+| https://modu.today/lotto/1155/ | ③ | 제외 | draw outside maintained history hub |
 | https://modu.today/lotto/1156/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
 | https://modu.today/lotto/1157/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
 | https://modu.today/lotto/1158/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
@@ -151,6 +151,7 @@
 | https://modu.today/lotto/1252/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
 | https://modu.today/lotto/1253/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
 | https://modu.today/lotto/1254/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
+| https://modu.today/lotto/1255/ | ③ | 포함 | 고유 회차 데이터: 기록 허브에 연결된 회차 유지 |
 | https://modu.today/lotto/history/ | ② | 포함 | 서비스/탐색/신뢰 정보 |
 | https://modu.today/lotto/ | ② | 포함 | 서비스/탐색/신뢰 정보 |
 | https://modu.today/naver6e73a9fbc73e45bd5d7efab1c336bf9a.html | 보호 | 제외 | 인증 파일 수정 금지 |
