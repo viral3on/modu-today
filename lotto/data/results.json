@@ -1,32 +1,45 @@
 {
   "source": "동행복권 로또6/45 추첨결과",
   "source_url": "https://www.dhlottery.co.kr/lt645/result",
-  "updated_at": "2026-12-13T22:45:26+09:00",
+  "updated_at": "2026-12-20T02:21:14+09:00",
   "latest": {
-    "draw": 1254,
-    "date": "2026-12-12",
+    "draw": 1255,
+    "date": "2026-12-19",
     "numbers": [
-      24,
-      33,
-      36,
-      39,
-      41,
-      43
+      4,
+      14,
+      16,
+      23,
+      31,
+      45
     ],
-    "bonus": 23,
-    "first_winners": 20,
-    "first_prize": 1465062394,
-    "second_winners": 74,
-    "second_prize": 65993802,
-    "third_winners": 3058,
-    "third_prize": 1596973,
-    "fourth_winners": 148633,
+    "bonus": 27,
+    "first_winners": 14,
+    "first_prize": 2038660849,
+    "second_winners": 73,
+    "second_prize": 65162676,
+    "third_winners": 3266,
+    "third_prize": 1456484,
+    "fourth_winners": 165982,
     "fourth_prize": 50000,
-    "fifth_winners": 2515062,
+    "fifth_winners": 2604574,
     "fifth_prize": 5000,
-    "sales": 118150581000
+    "sales": 118753945000
   },
   "draws": [
+    {
+      "draw": 1255,
+      "date": "2026-12-19",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus": 27
+    },
     {
       "draw": 1254,
       "date": "2026-12-12",
@@ -1313,19 +1326,6 @@
         45
       ],
       "bonus": 7
-    },
-    {
-      "draw": 1155,
-      "date": "2025-01-18",
-      "numbers": [
-        10,
-        16,
-        19,
-        27,
-        37,
-        38
-      ],
-      "bonus": 13
     }
   ]
 }
