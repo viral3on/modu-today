@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-19T21:56+09:00",
+"updated_at":"2026-12-20T10:14+09:00",
 "apartments":[
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"강릉오션시티아이파크"},
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"송정한신"},
@@ -17792,6 +17792,7 @@
 {"region_code":"11470","sido":"서울특별시","sigungu":"양천구","region":"서울특별시 양천구","dong":"신월동","apt":"상진지오벨리"},
 {"region_code":"11470","sido":"서울특별시","sigungu":"양천구","region":"서울특별시 양천구","dong":"신월동","apt":"새롬"},
 {"region_code":"11470","sido":"서울특별시","sigungu":"양천구","region":"서울특별시 양천구","dong":"신월동","apt":"서울가든"},
+{"region_code":"11470","sido":"서울특별시","sigungu":"양천구","region":"서울특별시 양천구","dong":"신월동","apt":"성림"},
 {"region_code":"11470","sido":"서울특별시","sigungu":"양천구","region":"서울특별시 양천구","dong":"신월동","apt":"성우"},
 {"region_code":"11470","sido":"서울특별시","sigungu":"양천구","region":"서울특별시 양천구","dong":"신월동","apt":"세아쎄닛빌"},
 {"region_code":"11470","sido":"서울특별시","sigungu":"양천구","region":"서울특별시 양천구","dong":"신월동","apt":"세제뉴타운"},
