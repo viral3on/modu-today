@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-24T21:04+09:00",
+"updated_at":"2026-12-24T23:31+09:00",
 "apartments":[
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"강릉오션시티아이파크"},
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"송정한신"},
@@ -12330,6 +12330,7 @@
 {"region_code":"26290","sido":"부산광역시","sigungu":"남구","region":"부산광역시 남구","dong":"감만동","apt":"삼일"},
 {"region_code":"26290","sido":"부산광역시","sigungu":"남구","region":"부산광역시 남구","dong":"감만동","apt":"우암자유4"},
 {"region_code":"26290","sido":"부산광역시","sigungu":"남구","region":"부산광역시 남구","dong":"감만동","apt":"우암자유5"},
+{"region_code":"26290","sido":"부산광역시","sigungu":"남구","region":"부산광역시 남구","dong":"감만동","apt":"유창1"},
 {"region_code":"26290","sido":"부산광역시","sigungu":"남구","region":"부산광역시 남구","dong":"감만동","apt":"유창그린2차"},
 {"region_code":"26290","sido":"부산광역시","sigungu":"남구","region":"부산광역시 남구","dong":"감만동","apt":"정원"},
 {"region_code":"26290","sido":"부산광역시","sigungu":"남구","region":"부산광역시 남구","dong":"감만동","apt":"하얏트"},
