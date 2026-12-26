@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-25T23:18+09:00",
+"updated_at":"2026-12-26T17:44+09:00",
 "apartments":[
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"강릉오션시티아이파크"},
 {"region_code":"51150","sido":"강원특별자치도","sigungu":"강릉시","region":"강원특별자치도 강릉시","dong":"견소동","apt":"송정한신"},
@@ -16390,6 +16390,7 @@
 {"region_code":"11230","sido":"서울특별시","sigungu":"동대문구","region":"서울특별시 동대문구","dong":"이문동","apt":"대림e-편한세상"},
 {"region_code":"11230","sido":"서울특별시","sigungu":"동대문구","region":"서울특별시 동대문구","dong":"이문동","apt":"대우"},
 {"region_code":"11230","sido":"서울특별시","sigungu":"동대문구","region":"서울특별시 동대문구","dong":"이문동","apt":"래미안라그란데"},
+{"region_code":"11230","sido":"서울특별시","sigungu":"동대문구","region":"서울특별시 동대문구","dong":"이문동","apt":"래미안라그란데(201동~211동)"},
 {"region_code":"11230","sido":"서울특별시","sigungu":"동대문구","region":"서울특별시 동대문구","dong":"이문동","apt":"래미안이문2차"},
 {"region_code":"11230","sido":"서울특별시","sigungu":"동대문구","region":"서울특별시 동대문구","dong":"이문동","apt":"민족통일MJ캠퍼스외대3차"},
 {"region_code":"11230","sido":"서울특별시","sigungu":"동대문구","region":"서울특별시 동대문구","dong":"이문동","apt":"삼익"},
